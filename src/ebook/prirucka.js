@@ -24,6 +24,7 @@
         initializeChecklistPersistence();
         initializeMobileNavigation();
         initializeScrollSpy();
+        initializePdfExport();
     });
 
     // ==========================================================================
@@ -468,6 +469,37 @@
     if (!('scrollBehavior' in document.documentElement.style)) {
         // Load polyfill for older browsers if needed
         console.warn('Smooth scroll not supported - consider adding smoothscroll-polyfill');
+    }
+
+    // ==========================================================================
+    // PDF Export
+    // ==========================================================================
+
+    function initializePdfExport() {
+        const exportBtn = document.getElementById('exportPdfBtn');
+        if (!exportBtn) return;
+
+        exportBtn.addEventListener('click', function() {
+            // Track export event
+            trackEvent('pdf', 'print_started', 'interactive_guide');
+
+            // Add print class to body for print-specific styling
+            document.body.classList.add('printing');
+
+            // Small delay to ensure class is applied
+            setTimeout(() => {
+                // Trigger browser print dialog
+                window.print();
+
+                // Remove print class after printing
+                setTimeout(() => {
+                    document.body.classList.remove('printing');
+                }, 1000);
+
+                // Track completion
+                trackEvent('pdf', 'print_dialog_opened', 'interactive_guide');
+            }, 100);
+        });
     }
 
     // ==========================================================================

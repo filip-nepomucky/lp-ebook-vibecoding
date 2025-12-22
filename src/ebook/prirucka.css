@@ -158,6 +158,71 @@ a:hover {
     color: var(--color-gray);
 }
 
+/* Export PDF Button */
+.nav-export {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid var(--color-gray-dark);
+}
+
+.export-pdf-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px;
+    background-color: var(--color-green);
+    color: var(--color-black);
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.export-pdf-btn:hover {
+    background-color: var(--color-white);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(213, 254, 157, 0.4);
+}
+
+.export-pdf-btn:active {
+    transform: translateY(0);
+}
+
+.export-pdf-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.export-pdf-btn svg {
+    flex-shrink: 0;
+}
+
+.export-pdf-btn.loading {
+    position: relative;
+}
+
+.export-pdf-btn.loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--color-black);
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
 /* ==========================================================================
    Mobile Bottom Navigation
    ========================================================================== */
@@ -1092,6 +1157,11 @@ a:hover {
         display: flex;
     }
 
+    /* Hide export button on mobile (sidebar is hidden) */
+    .nav-export {
+        display: none;
+    }
+
     .main-content {
         margin-left: 0;
         padding: 30px 20px 100px;
@@ -1248,24 +1318,377 @@ a:hover {
    ========================================================================== */
 
 @media print {
+    /* Force color printing */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+
+    /* Hide interactive elements */
     .sidebar-nav,
     .mobile-nav,
     .progress-bar,
-    .copy-btn {
-        display: none;
+    .copy-btn,
+    .export-pdf-btn,
+    .hero-cta {
+        display: none !important;
+    }
+
+    /* Reset layout for print */
+    body {
+        background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%) !important;
+        color: #E8E8E8 !important;
+        font-size: 11pt;
+        line-height: 1.5;
+        margin: 0;
+        padding: 0;
     }
 
     .main-content {
-        margin-left: 0;
+        margin-left: 0 !important;
+        padding: 20pt !important;
+        max-width: 100% !important;
+        width: 100% !important;
     }
 
-    body {
-        background-color: white;
-        color: black;
+    /* Page setup */
+    @page {
+        size: A4;
+        margin: 1.5cm;
     }
 
+    /* Typography for print - keep colors */
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+        break-after: avoid;
+    }
+
+    .hero-title {
+        font-size: 26pt;
+        margin-bottom: 10pt;
+        color: #D5FE9D !important;
+        background: linear-gradient(135deg, #D5FE9D 0%, #B8E67E 100%) !important;
+        -webkit-background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+        background-clip: text !important;
+    }
+
+    .hero-subtitle {
+        font-size: 14pt;
+        margin-bottom: 20pt;
+        color: #A0A0A0 !important;
+    }
+
+    .section-number {
+        color: #D5FE9D !important;
+        font-size: 40pt !important;
+    }
+
+    .section-header h2 {
+        font-size: 18pt;
+        margin-top: 20pt;
+        margin-bottom: 10pt;
+        color: #E8E8E8 !important;
+    }
+
+    .section-content h3 {
+        font-size: 14pt;
+        margin-top: 15pt;
+        margin-bottom: 8pt;
+        color: #D5FE9D !important;
+    }
+
+    .section-content h4 {
+        font-size: 12pt;
+        margin-top: 12pt;
+        margin-bottom: 6pt;
+        color: #E8E8E8 !important;
+    }
+
+    .section-content p,
+    .section-content li {
+        color: #B8B8B8 !important;
+    }
+
+    /* Page breaks */
+    .content-section {
+        page-break-before: auto;
+        break-before: auto;
+        page-break-inside: auto;
+        break-inside: auto;
+        margin-bottom: 20pt;
+    }
+
+    /* First section should start on same page as hero if possible */
+    .content-section:first-of-type {
+        page-break-before: avoid;
+        break-before: avoid;
+    }
+
+    /* Major sections can break to new page */
+    .content-section[id="claude-code"],
+    .content-section[id="github-setup"],
+    .content-section[id="vercel-setup"],
+    .content-section[id="vibecoding"] {
+        page-break-before: auto;
+        break-before: auto;
+    }
+
+    /* Keep important content together */
+    .highlight-box,
+    .info-box,
+    .warning-box,
+    .code-block,
+    .step-item,
+    .comparison-item,
+    .checklist-item {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    /* Links */
     a {
-        color: black;
-        text-decoration: underline;
+        color: #D5FE9D !important;
+        text-decoration: none;
+        border-bottom: 1px solid #D5FE9D;
+    }
+
+    a[href^="http"]:after {
+        content: " (" attr(href) ")";
+        font-size: 8pt;
+        color: #888;
+    }
+
+    /* Code blocks - keep dark theme */
+    .code-block {
+        background: rgba(21, 23, 25, 0.9) !important;
+        border: 1px solid rgba(213, 254, 157, 0.2) !important;
+        padding: 10pt !important;
+        margin: 10pt 0 !important;
+        font-size: 9pt;
+        overflow: visible !important;
+        border-radius: 8pt;
+    }
+
+    pre, code {
+        background: rgba(21, 23, 25, 0.9) !important;
+        color: #D5FE9D !important;
+        font-family: 'Courier New', monospace;
+        font-size: 9pt;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+    }
+
+    /* Boxes and highlights - keep colors */
+    .highlight-box,
+    .info-box,
+    .warning-box {
+        padding: 10pt !important;
+        margin: 10pt 0 !important;
+        border-radius: 8pt;
+    }
+
+    .highlight-box {
+        background: rgba(213, 254, 157, 0.1) !important;
+        border: 1px solid rgba(213, 254, 157, 0.3) !important;
+        border-left: 3pt solid #D5FE9D !important;
+    }
+
+    .info-box {
+        background: rgba(74, 158, 255, 0.1) !important;
+        border: 1px solid rgba(74, 158, 255, 0.3) !important;
+        border-left: 3pt solid #4A9EFF !important;
+    }
+
+    .warning-box {
+        background: rgba(255, 107, 107, 0.1) !important;
+        border: 1px solid rgba(255, 107, 107, 0.3) !important;
+        border-left: 3pt solid #FF6B6B !important;
+    }
+
+    .highlight-box .icon,
+    .info-box .icon,
+    .warning-box .icon {
+        color: #D5FE9D !important;
+    }
+
+    /* Checkboxes - styled boxes */
+    input[type="checkbox"] {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        width: 12pt;
+        height: 12pt;
+        border: 1.5pt solid #D5FE9D;
+        background: rgba(213, 254, 157, 0.1);
+        margin-right: 5pt;
+        position: relative;
+        vertical-align: middle;
+        border-radius: 3pt;
+    }
+
+    input[type="checkbox"]:checked {
+        background: #D5FE9D !important;
+    }
+
+    input[type="checkbox"]:checked:after {
+        content: "✓";
+        position: absolute;
+        top: -2pt;
+        left: 2pt;
+        font-size: 12pt;
+        color: #0a0a0a;
+        font-weight: bold;
+    }
+
+    /* Step numbers and badges */
+    .step-number,
+    .timeline-marker {
+        background: #D5FE9D !important;
+        color: #0a0a0a !important;
+        border-radius: 50%;
+        font-weight: bold;
+    }
+
+    /* Workflow and timeline */
+    .workflow-step,
+    .timeline-item {
+        background: rgba(255, 255, 255, 0.03) !important;
+        border: 1px solid rgba(213, 254, 157, 0.2) !important;
+        border-radius: 8pt;
+    }
+
+    .workflow-step .icon,
+    .timeline-item .icon {
+        color: #D5FE9D !important;
+    }
+
+    /* Grids - keep colors */
+    .comparison-grid,
+    .concept-grid,
+    .focus-grid,
+    .checklist-grid,
+    .resources-grid,
+    .tools-grid,
+    .takeaway-grid,
+    .mistakes-grid {
+        display: block !important;
+    }
+
+    .comparison-grid > *,
+    .concept-grid > *,
+    .focus-grid > *,
+    .checklist-grid > *,
+    .resources-grid > *,
+    .tools-grid > *,
+    .takeaway-grid > *,
+    .mistakes-grid > * {
+        margin-bottom: 10pt;
+        page-break-inside: avoid;
+        break-inside: avoid;
+        background: rgba(255, 255, 255, 0.03) !important;
+        border: 1px solid rgba(213, 254, 157, 0.15) !important;
+        border-radius: 8pt;
+        padding: 10pt;
+    }
+
+    /* Comparison items */
+    .comparison-item h4,
+    .concept-card h4,
+    .checklist-item h4 {
+        color: #D5FE9D !important;
+    }
+
+    /* Timeline */
+    .timeline-item {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        margin-bottom: 15pt;
+    }
+
+    .timeline-line {
+        background: rgba(213, 254, 157, 0.2) !important;
+    }
+
+    /* Icons and decorative elements */
+    .icon {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+        color: #D5FE9D !important;
+    }
+
+    /* CTA Buttons - styled but non-clickable */
+    .cta-button,
+    .guide-btn {
+        background: linear-gradient(135deg, #D5FE9D 0%, #B8E67E 100%) !important;
+        color: #0a0a0a !important;
+        border: none !important;
+        padding: 10pt 20pt;
+        border-radius: 8pt;
+        font-weight: bold;
+    }
+
+    /* Footer */
+    .footer {
+        page-break-before: always;
+        break-before: always;
+        margin-top: 30pt;
+        padding-top: 15pt;
+        border-top: 1pt solid rgba(213, 254, 157, 0.3);
+        color: #888 !important;
+    }
+
+    .footer a {
+        color: #D5FE9D !important;
+    }
+
+    /* Remove animations */
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    /* Hero section */
+    .hero-section {
+        background: rgba(255, 255, 255, 0.02) !important;
+        border-radius: 12pt;
+        padding: 20pt;
+        margin-bottom: 20pt;
+        page-break-after: avoid;
+        break-after: avoid;
+    }
+
+    .hero-section .timeline-container {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .hero-section .quick-checklist {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        margin-bottom: 0 !important;
+    }
+
+    /* Lead text */
+    .lead {
+        color: #B8B8B8 !important;
+        font-size: 12pt;
+    }
+
+    /* Strong and emphasis */
+    strong {
+        color: #D5FE9D !important;
+    }
+
+    em {
+        color: #E8E8E8 !important;
+    }
+
+    /* Lists */
+    ul li::marker,
+    ol li::marker {
+        color: #D5FE9D !important;
     }
 }
