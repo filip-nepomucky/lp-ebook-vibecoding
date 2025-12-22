@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stáhněte si e-book o vibecodingu - Jak pomocí Claude Code spustit web za hodinu">
+    <title>Vibecoding v praxi | E-book zdarma | Nifty Minds</title>
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+
+    <!-- Meta Pixel -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', 'YOUR_PIXEL_ID');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/>
+    </noscript>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Code Pattern - Scrolling like movie credits -->
+    <div class="code-background"></div>
+
+    <!-- Pixel Art Characters -->
+    <div class="pixel-char pixel-char-1">
+        <svg width="60" height="60" viewBox="0 0 60 60">
+            <rect x="15" y="10" width="10" height="10" fill="#D5FE9D"/>
+            <rect x="35" y="10" width="10" height="10" fill="#D5FE9D"/>
+            <rect x="10" y="20" width="40" height="20" fill="#D5FE9D"/>
+            <rect x="5" y="40" width="15" height="10" fill="#D5FE9D"/>
+            <rect x="40" y="40" width="15" height="10" fill="#D5FE9D"/>
+            <rect x="20" y="25" width="5" height="5" fill="#000"/>
+            <rect x="35" y="25" width="5" height="5" fill="#000"/>
+        </svg>
+    </div>
+
+    <div class="pixel-char pixel-char-2">
+        <svg width="60" height="60" viewBox="0 0 60 60">
+            <rect x="15" y="10" width="10" height="10" fill="#D5FE9D"/>
+            <rect x="35" y="10" width="10" height="10" fill="#D5FE9D"/>
+            <rect x="10" y="20" width="40" height="20" fill="#D5FE9D"/>
+            <rect x="5" y="40" width="15" height="10" fill="#D5FE9D"/>
+            <rect x="40" y="40" width="15" height="10" fill="#D5FE9D"/>
+            <rect x="20" y="25" width="5" height="5" fill="#000"/>
+            <rect x="35" y="25" width="5" height="5" fill="#000"/>
+        </svg>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Logo -->
+        <div class="logo">
+            <img src="src/logos/logo-Nifty-Minds-RGB-G.png" alt="Nifty Minds" />
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1 class="title-main">Vibecoding v praxi</h1>
+            <h2 class="subtitle">Jak pomocí Claude Code spustit web za hodinu</h2>
+
+            <div class="features">
+                <div class="feature">
+                    <span class="feature-icon">⚡</span>
+                    <span>Praktický průvodce krok za krokem</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🚀</span>
+                    <span>Od nápadu k live webu za 60 minut</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">💻</span>
+                    <span>Žádné pokročilé technické znalosti</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form Section -->
+        <section class="form-section">
+            <div class="form-container">
+                <h3 class="form-title">Stáhněte si e-book zdarma</h3>
+                <p class="form-subtitle">Zadejte své kontaktní údaje a e-book vám pošleme na e-mail</p>
+
+                <form id="ebookForm" class="ebook-form">
+                    <div class="form-group">
+                        <label for="name">Jméno a příjmení</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                            placeholder="Petr Novák"
+                        />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mailová adresa</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            placeholder="petr@example.com"
+                        />
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input
+                                type="checkbox"
+                                id="consent"
+                                name="consent"
+                                required
+                            />
+                            <span>Souhlasím se zpracováním osobních údajů a zasíláním obchodních sdělení</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span>Stáhnout e-book zdarma</span>
+                        <span class="arrow">→</span>
+                    </button>
+                </form>
+
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="success-icon">✓</div>
+                    <h4>Děkujeme!</h4>
+                    <p>E-book jsme vám odeslali na váš e-mail. Zkontrolujte prosím i složku spam.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>© 2024 Nifty Minds</p>
+                <div class="footer-links">
+                    <a href="https://www.niftyminds.cz" target="_blank">www.niftyminds.cz</a>
+                    <span class="separator">|</span>
+                    <a href="https://www.instagram.com/niftyminds.cz/" target="_blank">Instagram</a>
+                    <span class="separator">|</span>
+                    <a href="mailto:hello@niftyminds.cz">hello@niftyminds.cz</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
