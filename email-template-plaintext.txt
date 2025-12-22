@@ -1,0 +1,42 @@
+Dobrý den *|NAME|*!
+
+Děkujeme za váš zájem o e-book "Vibecoding v praxi"!
+
+Váš průvodce tím, jak pomocí Claude Code spustit funkční web za 60 minut, je připravený ke stažení.
+
+📥 STÁHNOUT E-BOOK:
+https://vibecoding.niftyminds.agency/src/ebook/ebook_vibecoding.pdf
+
+---
+
+CO SE V E-BOOKU DOZVÍTE:
+
+• Jak nastavit projekt a nástroje (GitHub, Vercel)
+• Praktický postup vibecoding s Claude Code
+• Časová osa 0-60 minut krok za krokem
+• Deploy webu na Vercel s vlastní doménou
+• Tipy na nejčastější chyby a jak se jim vyhnout
+
+---
+
+💡 TIP: Nejlepší výsledky dosáhnete, když budete postupovat podle e-booku krok za krokem a nebudete se bát experimentovat. Vibecoding je o flow, ne o dokonalosti!
+
+---
+
+Pokud máte jakékoliv dotazy nebo potřebujete pomoct, neváhejte nás kontaktovat na hello@niftyminds.cz
+
+Hodně zdaru při tvorbě!
+
+Tým Nifty Minds
+
+---
+
+🌐 Web: https://www.niftyminds.cz
+📱 Instagram: https://www.instagram.com/niftyminds.cz/
+✉️ Email: hello@niftyminds.cz
+
+---
+
+Tento e-mail jste obdrželi, protože jste si stáhli e-book na vibecoding.niftyminds.agency
+
+Odhlásit se z odběru: *|UNSUB|*

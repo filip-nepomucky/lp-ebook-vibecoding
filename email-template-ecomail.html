@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Váš e-book Vibecoding v praxi</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #000000;
+            color: #ffffff;
+        }
+        .header {
+            padding: 40px 30px 30px;
+            text-align: center;
+            background-color: #000000;
+        }
+        .logo {
+            margin-bottom: 20px;
+        }
+        .content {
+            padding: 30px;
+            background-color: #000000;
+        }
+        .greeting {
+            font-size: 24px;
+            font-weight: 700;
+            color: #D5FE9D;
+            margin-bottom: 20px;
+        }
+        .message {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #ffffff;
+            margin-bottom: 25px;
+        }
+        .download-button {
+            text-align: center;
+            margin: 40px 0;
+        }
+        .download-button a {
+            display: inline-block;
+            padding: 18px 40px;
+            background-color: #D5FE9D;
+            color: #000000;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 700;
+            border-radius: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .features {
+            margin: 30px 0;
+            padding: 25px;
+            background-color: rgba(213, 254, 157, 0.1);
+            border: 1px solid rgba(213, 254, 157, 0.2);
+            border-radius: 8px;
+        }
+        .features h3 {
+            color: #D5FE9D;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        .features ul {
+            margin: 0;
+            padding-left: 20px;
+            color: #ffffff;
+        }
+        .features li {
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+        .tips {
+            background-color: rgba(255, 68, 68, 0.1);
+            border-left: 4px solid #FF4444;
+            padding: 20px;
+            margin: 25px 0;
+        }
+        .tips p {
+            margin: 0;
+            color: #ffffff;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .footer {
+            padding: 30px;
+            text-align: center;
+            background-color: #000000;
+            border-top: 1px solid rgba(213, 254, 157, 0.2);
+        }
+        .footer p {
+            margin: 5px 0;
+            font-size: 14px;
+            color: #888888;
+        }
+        .footer a {
+            color: #D5FE9D;
+            text-decoration: none;
+        }
+        .social-links {
+            margin: 20px 0;
+        }
+        .social-links a {
+            display: inline-block;
+            margin: 0 10px;
+            color: #D5FE9D;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .unsubscribe {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #666666;
+        }
+        .unsubscribe a {
+            color: #888888;
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media only screen and (max-width: 600px) {
+            .content {
+                padding: 20px;
+            }
+            .greeting {
+                font-size: 20px;
+            }
+            .message {
+                font-size: 15px;
+            }
+            .download-button a {
+                padding: 16px 30px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">
+                <img src="https://vibecoding.niftyminds.agency/src/logos/logo-Nifty-Minds-RGB-G.png"
+                     alt="Nifty Minds"
+                     width="200"
+                     style="max-width: 100%; height: auto;">
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <!-- Greeting -->
+            <div class="greeting">
+                Dobrý den *|NAME|*! 👋
+            </div>
+
+            <!-- Main Message -->
+            <div class="message">
+                <p>Děkujeme za váš zájem o e-book <strong style="color: #D5FE9D;">Vibecoding v praxi</strong>!</p>
+
+                <p>Váš průvodce tím, jak pomocí Claude Code spustit funkční web za 60 minut, je připravený ke stažení.</p>
+            </div>
+
+            <!-- Download Button -->
+            <div class="download-button">
+                <a href="https://vibecoding.niftyminds.agency/src/ebook/ebook_vibecoding.pdf" target="_blank">
+                    📥 Stáhnout e-book
+                </a>
+            </div>
+
+            <!-- Features Box -->
+            <div class="features">
+                <h3>Co se v e-booku dozvíte:</h3>
+                <ul>
+                    <li>Jak nastavit projekt a nástroje (GitHub, Vercel)</li>
+                    <li>Praktický postup vibecoding s Claude Code</li>
+                    <li>Časová osa 0-60 minut krok za krokem</li>
+                    <li>Deploy webu na Vercel s vlastní doménou</li>
+                    <li>Tipy na nejčastější chyby a jak se jim vyhnout</li>
+                </ul>
+            </div>
+
+            <!-- Tips -->
+            <div class="tips">
+                <p><strong>💡 Tip:</strong> Nejlepší výsledky dosáhnete, když budete postupovat podle e-booku krok za krokem a nebudete se bát experimentovat. Vibecoding je o flow, ne o dokonalosti!</p>
+            </div>
+
+            <!-- Additional Message -->
+            <div class="message">
+                <p>Pokud máte jakékoliv dotazy nebo potřebujete pomoct, neváhejte nás kontaktovat na <a href="mailto:hello@niftyminds.cz" style="color: #D5FE9D; text-decoration: none;">hello@niftyminds.cz</a></p>
+
+                <p style="margin-top: 25px;">Hodně zdaru při tvorbě!</p>
+
+                <p style="color: #D5FE9D; font-weight: 600;">Tým Nifty Minds</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="social-links">
+                <a href="https://www.niftyminds.cz" target="_blank">🌐 Web</a>
+                <a href="https://www.instagram.com/niftyminds.cz/" target="_blank">📱 Instagram</a>
+                <a href="mailto:hello@niftyminds.cz">✉️ Email</a>
+            </div>
+
+            <p><strong>Nifty Minds</strong></p>
+            <p>Digitální agentura pro moderní web</p>
+            <p><a href="https://www.niftyminds.cz">www.niftyminds.cz</a></p>
+
+            <div class="unsubscribe">
+                <p>Tento e-mail jste obdrželi, protože jste si stáhli e-book na <a href="https://vibecoding.niftyminds.agency">vibecoding.niftyminds.agency</a></p>
+                <p><a href="*|UNSUB|*">Odhlásit se z odběru</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
