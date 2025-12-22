@@ -24,19 +24,25 @@ function trackPageView() {
 function trackFormSubmission(formData) {
     // Google Analytics - Lead event
     if (typeof gtag !== 'undefined') {
+        console.log('📊 Sending Lead event to Google Analytics...');
         gtag('event', 'generate_lead', {
             event_category: 'engagement',
             event_label: 'ebook_download',
             value: 1
         });
+        console.log('✅ Lead event sent to Google Analytics');
     }
 
     // Meta Pixel - Lead event
     if (typeof fbq !== 'undefined') {
+        console.log('🎯 Sending Lead event to Meta Pixel...');
         fbq('track', 'Lead', {
             content_name: 'Vibecoding E-book',
             content_category: 'E-book Download'
         });
+        console.log('✅ Lead event sent to Meta Pixel');
+    } else {
+        console.warn('⚠️ Meta Pixel (fbq) is not defined - Lead event NOT sent');
     }
 
     // Data Layer push
