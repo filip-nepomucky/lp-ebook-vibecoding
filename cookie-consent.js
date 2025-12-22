@@ -38,14 +38,12 @@
             });
         }
 
-        // Initialize Meta Pixel
+        // Initialize Meta Pixel - Fire PageView event after consent
         if (typeof fbq !== 'undefined') {
-            fbq('consent', 'grant');
-            // Fire PageView event after consent
             fbq('track', 'PageView');
         }
 
-        console.log('Tracking initialized with user consent');
+        console.log('✅ Tracking initialized with user consent');
 
         // Dispatch custom event for other scripts to listen to
         window.dispatchEvent(new CustomEvent('trackingConsented'));
@@ -61,12 +59,7 @@
             });
         }
 
-        // Disable Meta Pixel
-        if (typeof fbq !== 'undefined') {
-            fbq('consent', 'revoke');
-        }
-
-        console.log('Tracking revoked by user');
+        console.log('❌ Tracking revoked by user - no data will be sent');
     }
 
     // Create and show cookie banner
