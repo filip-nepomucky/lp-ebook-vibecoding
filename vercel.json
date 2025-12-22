@@ -11,9 +11,5 @@
       "src": "/api/(.*)",
       "dest": "/api/$1"
     }
-  ],
-  "env": {
-    "ECOMAIL_API_KEY": "@ecomail-api-key",
-    "ECOMAIL_LIST_ID": "@ecomail-list-id"
-  }
+  ]
 }
