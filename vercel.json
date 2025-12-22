@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/src/ebook/ebook_vibecoding.pdf",
+      "destination": "/src/ebook/",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/:path*",

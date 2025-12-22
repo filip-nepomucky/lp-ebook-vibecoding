@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibecoding v praxi - Kompletní průvodce | Nifty Minds</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Kompletní interaktivní průvodce: Jak pomocí Claude Code spustit funkční web za 60 minut. Krok za krokem s příklady, tipy a checklistem.">
+    <meta name="keywords" content="vibecoding, claude code, web development, vercel, github, tutorial, průvodce">
+    <meta name="author" content="Nifty Minds">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Vibecoding v praxi - Kompletní průvodce">
+    <meta property="og:description" content="Jak pomocí Claude Code spustit funkční web za 60 minut">
+    <meta property="og:image" content="https://vibecoding.niftyminds.agency/og-image-vibecoding.png">
+    <meta property="og:url" content="https://vibecoding.niftyminds.agency/src/ebook/">
+    <meta property="og:type" content="article">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../../favicon.png">
+
+    <!-- Prism.js for syntax highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="prirucka.css">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "Vibecoding v praxi - Jak spustit web za 60 minut",
+        "description": "Kompletní interaktivní průvodce: Jak pomocí Claude Code spustit funkční web za 60 minut. Krok za krokem s příklady, tipy a checklistem.",
+        "image": "https://vibecoding.niftyminds.agency/og-image-vibecoding.png",
+        "totalTime": "PT1H",
+        "estimatedCost": {
+            "@type": "MonetaryAmount",
+            "currency": "CZK",
+            "value": "0"
+        },
+        "tool": [
+            {
+                "@type": "HowToTool",
+                "name": "Claude Code"
+            },
+            {
+                "@type": "HowToTool",
+                "name": "GitHub"
+            },
+            {
+                "@type": "HowToTool",
+                "name": "Vercel"
+            }
+        ],
+        "step": [
+            {
+                "@type": "HowToStep",
+                "name": "Nastavení cíle a mindsetu",
+                "text": "Ujasněte si, co chcete vytvořit. Jednoduchý web - osobní prezentaci, landing page nebo malé MVP.",
+                "position": 1,
+                "itemListElement": [{
+                    "@type": "HowToDirection",
+                    "text": "Přijměte fakt, že první verze nebude perfektní"
+                }]
+            },
+            {
+                "@type": "HowToStep",
+                "name": "GitHub Setup",
+                "text": "Vytvoření účtu na GitHubu a pochopení základních konceptů.",
+                "url": "https://vibecoding.niftyminds.agency/prirucka.html#github-setup",
+                "position": 2,
+                "itemListElement": [{
+                    "@type": "HowToDirection",
+                    "text": "Registrace na GitHub.com, potvrzení e-mailu a přihlášení"
+                }]
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Vercel Setup",
+                "text": "Propojení s Vercelem pro automatický hosting a deploy.",
+                "url": "https://vibecoding.niftyminds.agency/prirucka.html#vercel-setup",
+                "position": 3,
+                "itemListElement": [{
+                    "@type": "HowToDirection",
+                    "text": "Registrace na Vercel.com pomocí GitHub účtu"
+                }]
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Vibecoding s Claude Code",
+                "text": "Generování kódu pomocí AI asistenta Claude Code s iterativním přístupem.",
+                "url": "https://vibecoding.niftyminds.agency/prirucka.html#vibecoding",
+                "position": 4,
+                "itemListElement": [{
+                    "@type": "HowToDirection",
+                    "text": "Vygenerujte základní strukturu projektu, doplňte obsah a iterujte"
+                }]
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Úpravy a ladění",
+                "text": "Rychlé úpravy zaměřené na důležité věci - texty, responzivitu, funkčnost.",
+                "url": "https://vibecoding.niftyminds.agency/prirucka.html#upravy",
+                "position": 5
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Deploy na Vercel",
+                "text": "Nahrání kódu na GitHub a automatické nasazení přes Vercel.",
+                "url": "https://vibecoding.niftyminds.agency/prirucka.html#deploy",
+                "position": 6,
+                "itemListElement": [{
+                    "@type": "HowToDirection",
+                    "text": "Git commit, push na GitHub a import projektu do Vercelu"
+                }]
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Kontrola a testování",
+                "text": "Finální kontrola funkčnosti, responzivity a obsahu.",
+                "url": "https://vibecoding.niftyminds.agency/prirucka.html#kontrola",
+                "position": 7
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Publikování a sdílení",
+                "text": "Web je hotový a připravený ke sdílení se světem.",
+                "url": "https://vibecoding.niftyminds.agency/prirucka.html#zaver",
+                "position": 8
+            }
+        ],
+        "author": {
+            "@type": "Organization",
+            "name": "Nifty Minds",
+            "url": "https://www.niftyminds.cz",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://vibecoding.niftyminds.agency/src/logos/logo-Nifty-Minds-RGB-G.png"
+            },
+            "sameAs": [
+                "https://www.instagram.com/niftyminds.cz/"
+            ]
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Nifty Minds",
+            "url": "https://www.niftyminds.cz"
+        },
+        "datePublished": "2025-01-15",
+        "dateModified": "2025-01-15",
+        "inLanguage": "cs-CZ"
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Progress Indicator -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="sidebar-nav" id="sidebarNav">
+        <div class="nav-logo">
+            <img src="/src/logos/logo-Nifty-Minds-RGB-G.png" alt="Nifty Minds" width="120">
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#uvod" class="nav-link active" data-section="uvod">Úvod</a></li>
+            <li><a href="#claude-code" class="nav-link" data-section="claude-code">Claude Code</a></li>
+            <li><a href="#github-setup" class="nav-link" data-section="github-setup">GitHub Setup</a></li>
+            <li><a href="#vercel-setup" class="nav-link" data-section="vercel-setup">Vercel Setup</a></li>
+            <li><a href="#vibecoding" class="nav-link" data-section="vibecoding">Vibecoding</a></li>
+            <li><a href="#upravy" class="nav-link" data-section="upravy">Úpravy</a></li>
+            <li><a href="#deploy" class="nav-link" data-section="deploy">Deploy</a></li>
+            <li><a href="#kontrola" class="nav-link" data-section="kontrola">Kontrola</a></li>
+            <li><a href="#zaver" class="nav-link" data-section="zaver">Závěr</a></li>
+        </ul>
+        <div class="nav-progress">
+            <div class="progress-circle">
+                <span id="progressPercentage">0%</span>
+            </div>
+            <p class="progress-text">Dokončeno</p>
+        </div>
+    </nav>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-nav" id="mobileNav">
+        <button class="mobile-nav-btn" id="mobilePrevBtn">← Předchozí</button>
+        <span class="mobile-nav-progress" id="mobileProgress">1/8</span>
+        <button class="mobile-nav-btn" id="mobileNextBtn">Další →</button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1 class="hero-title">Vibecoding v praxi</h1>
+            <p class="hero-subtitle">Jak pomocí Claude Code spustit funkční web za 60 minut</p>
+
+            <!-- Timeline Visualization -->
+            <div class="timeline-container">
+                <div class="timeline-header">
+                    <h3>Časová osa: 0–60 minut</h3>
+                    <p>Jeden hodinový sprint od nápadu k publikovanému webu</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item" data-time="0-5">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">0–5 min</span>
+                            <span class="timeline-label">Nastavení cíle</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-time="5-10">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">5–10 min</span>
+                            <span class="timeline-label">GitHub & Vercel</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-time="10-25">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">10–25 min</span>
+                            <span class="timeline-label">Vibecoding</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-time="25-40">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">25–40 min</span>
+                            <span class="timeline-label">Úpravy & Ladění</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-time="40-50">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">40–50 min</span>
+                            <span class="timeline-label">Deploy</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-time="50-60">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-time">50–60 min</span>
+                            <span class="timeline-label">Kontrola</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Start Checklist -->
+            <div class="quick-checklist">
+                <h3>Před začátkem si připravte:</h3>
+                <div class="checklist-grid">
+                    <label class="checklist-item">
+                        <input type="checkbox" id="check-claude">
+                        <span>Přístup k Claude Code</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" id="check-github">
+                        <span>GitHub účet</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" id="check-vercel">
+                        <span>Vercel účet</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" id="check-idea">
+                        <span>Nápad na web</span>
+                    </label>
+                </div>
+            </div>
+
+            <a href="#uvod" class="hero-cta">Začít průvodce →</a>
+        </section>
+
+        <!-- Section 1: Úvod -->
+        <section id="uvod" class="content-section" data-section="uvod">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2>Úvod: Co je vibecoding?</h2>
+            </div>
+
+            <div class="section-content">
+                <p class="lead">Vytvořit a publikovat web dnes neznamená týdny práce, složitý setup ani hluboké
+                    technické znalosti. Díky vibecodingu a nástroji Claude Code je možné dostat funkční web online během
+                    jedné hodiny.</p>
+
+                <div class="info-box">
+                    <h4>Cílem tohoto návodu není dokonalost.</h4>
+                    <p>Cílem je <strong>funkční, publikovaný web</strong>.</p>
+                </div>
+
+                <h3>Co je vibecoding?</h3>
+                <p>Vibecoding je přístup k vývoji, kde se zaměřujete na flow a výsledek místo na technické detaily.
+                    Klíčové principy:</p>
+
+                <ul class="feature-list">
+                    <li><strong>Rychlý start</strong> – Začnete psát kód okamžitě, bez přípravy</li>
+                    <li><strong>Iterativní vývoj</strong> – Malé kroky, neustálé zlepšování</li>
+                    <li><strong>AI jako partner</strong> – Claude Code jako spolupracovník, ne jen nástroj</li>
+                    <li><strong>Důraz na výsledek</strong> – Funkční web je lepší než žádný web</li>
+                </ul>
+
+                <h3>Proč Claude Code?</h3>
+                <p>Claude Code je ideální nástroj pro vibecoding, protože:</p>
+
+                <div class="comparison-grid">
+                    <div class="comparison-item">
+                        <h4>✅ Rozumí kontextu</h4>
+                        <p>Dokáže pracovat s celým projektem najednou</p>
+                    </div>
+                    <div class="comparison-item">
+                        <h4>✅ Generuje kvalitní kód</h4>
+                        <p>Moderní best practices out of the box</p>
+                    </div>
+                    <div class="comparison-item">
+                        <h4>✅ Rychlé iterace</h4>
+                        <p>Úpravy kódu v reálném čase</p>
+                    </div>
+                    <div class="comparison-item">
+                        <h4>✅ Vysvětluje rozhodnutí</h4>
+                        <p>Učíte se při práci</p>
+                    </div>
+                </div>
+
+                <h3>Co budete potřebovat?</h3>
+                <div class="requirements-list">
+                    <div class="requirement-item">
+                        <span class="requirement-icon">🤖</span>
+                        <div>
+                            <h4>Claude Code</h4>
+                            <p>Přístup přes Claude.ai (Pro nebo Teams účet)</p>
+                        </div>
+                    </div>
+                    <div class="requirement-item">
+                        <span class="requirement-icon">📁</span>
+                        <div>
+                            <h4>GitHub účet</h4>
+                            <p>Free účet stačí, slouží jako úložiště kódu</p>
+                        </div>
+                    </div>
+                    <div class="requirement-item">
+                        <span class="requirement-icon">🚀</span>
+                        <div>
+                            <h4>Vercel účet</h4>
+                            <p>Free hosting a automatický deploy</p>
+                        </div>
+                    </div>
+                    <div class="requirement-item">
+                        <span class="requirement-icon">💡</span>
+                        <div>
+                            <h4>Jasný cíl</h4>
+                            <p>Vědět, jaký web chcete vytvořit</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <h4>💡 Tip na začátek</h4>
+                    <p>Nejlepší první projekt je <strong>landing page</strong> – jedna stránka s jasným cílem. Ideální
+                        pro naučení celého workflow.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Claude Code -->
+        <section id="claude-code" class="content-section" data-section="claude-code">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2>Claude Code Setup</h2>
+                <span class="section-time">⏱️ 5–10 minut</span>
+            </div>
+
+            <div class="section-content">
+                <p class="lead">Claude Code je oficiální nástroj od Anthropic, který vám pomůže generovat kód pomocí AI.
+                    Můžete ho používat přímo v prohlížeči nebo jako CLI nástroj.</p>
+
+                <h3>Jak začít s Claude Code?</h3>
+                <p>Claude Code je oficiální CLI nástroj od Anthropic. Existují dva způsoby, jak ho používat:</p>
+
+                <div class="comparison-grid">
+                    <div class="comparison-item">
+                        <h4>🌐 Webová verze (nejjednodušší)</h4>
+                        <p><strong>Claude.ai</strong> - používejte přímo v prohlížeči bez instalace</p>
+                        <div class="step-by-step" style="margin-top: 20px;">
+                            <div class="step-item" style="border: none; padding: 0; margin: 0;">
+                                <span class="step-number">1</span>
+                                <div class="step-content">
+                                    <p style="margin: 0;">Přejděte na <a href="https://claude.ai" target="_blank"
+                                            rel="noopener">claude.ai</a></p>
+                                </div>
+                            </div>
+                            <div class="step-item" style="border: none; padding: 0; margin: 10px 0 0 0;">
+                                <span class="step-number">2</span>
+                                <div class="step-content">
+                                    <p style="margin: 0;">Přihlaste se (nebo vytvořte účet)</p>
+                                </div>
+                            </div>
+                            <div class="step-item" style="border: none; padding: 0; margin: 10px 0 0 0;">
+                                <span class="step-number">3</span>
+                                <div class="step-content">
+                                    <p style="margin: 0;">Klikněte na "Use Claude Code" v menu</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comparison-item">
+                        <h4>💻 CLI verze (pokročilé)</h4>
+                        <p><strong>Claude Code CLI</strong> - terminálový nástroj pro lokální vývoj</p>
+                        <div class="code-block small" style="margin-top: 20px;">
+                            <button class="copy-btn" data-copy="install-cli">Kopírovat</button>
+                            <pre><code id="install-cli" class="language-bash"># Instalace pomocí npm
+npm install -g @anthropics/claude-code
+
+# Nebo pomocí Homebrew (macOS)
+brew install claude-code
+
+# Spuštění
+claude-code</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <h4>💳 Jaký tarif potřebuji?</h4>
+                    <ul style="margin: 15px 0 0 20px;">
+                        <li><strong>Claude Free</strong> - Základní funkce, limitované použití</li>
+                        <li><strong>Claude Pro ($20/měsíc)</strong> - Doporučeno pro vibecoding, vyšší limity</li>
+                        <li><strong>Claude Team</strong> - Pro týmy, sdílené projekty</li>
+                    </ul>
+                    <p style="margin-top: 15px;"><strong>Tip:</strong> Pro tento tutoriál stačí Free tarif, ale Pro vám
+                        dá více kreativity bez čekání na limity.</p>
+                </div>
+
+                <h3>První kroky s Claude Code</h3>
+                <div class="step-by-step">
+                    <div class="step-item">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Vytvořte nový projekt</h4>
+                            <p>V Claude Code řekněte: <em>"Vytvoř nový projekt pro landing page"</em></p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Popište, co chcete</h4>
+                            <p>Buďte konkrétní: "Chci černé pozadí, zelené akcenty, responzivní design"</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">3</span>
+                        <div class="step-content">
+                            <h4>Iterujte a vylepšujte</h4>
+                            <p>Claude vygeneruje kód → vy dáte feedback → Claude upraví → opakujte</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Co je to CLI a jak ho použít?</h3>
+                <div class="info-box">
+                    <h4>📖 Co je CLI?</h4>
+                    <p><strong>CLI = Command Line Interface</strong> (rozhraní příkazové řádky)</p>
+                    <p>Místo klikání v okně píšete příkazy do terminálu/konzole. Vypadá to komplikovaně, ale je to mocný
+                        nástroj.</p>
+                    <p><strong>Výhody:</strong> Rychlejší workflow, více kontrol, lepší integrace s vývojovými nástroji
+                    </p>
+                </div>
+
+                <h3>Jak spustit Claude Code (CLI verze)</h3>
+                <p>Praktický průvodce krok za krokem:</p>
+
+                <div class="step-by-step">
+                    <div class="step-item">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Vytvořte složku pro projekt</h4>
+                            <p>Na svém počítači si vytvořte složku, kde bude váš web. Například:</p>
+                            <div class="code-block small">
+                                <button class="copy-btn" data-copy="mkdir-project">Kopírovat</button>
+                                <pre><code id="mkdir-project" class="language-bash"># Windows
+cd Desktop
+mkdir muj-web
+cd muj-web
+
+# macOS / Linux
+cd ~/Desktop
+mkdir muj-web
+cd muj-web</code></pre>
+                            </div>
+                            <p style="margin-top: 10px; font-size: 14px; color: #888;"><strong>Vysvětlení:</strong>
+                                <code>mkdir</code> = make directory (vytvoř složku), <code>cd</code> = change directory
+                                (přejdi do složky)</p>
+                        </div>
+                    </div>
+
+                    <div class="step-item">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Otevřete terminál v této složce</h4>
+                            <p><strong>Windows:</strong> Klikněte pravým tlačítkem ve složce → "Otevřít v terminálu"
+                                nebo "Open in Terminal"</p>
+                            <p><strong>macOS:</strong> Pravý klik ve složce (ve Finderu) → "Nový Terminál v této složce"
+                            </p>
+                            <p><strong>Linux:</strong> Pravý klik → "Open Terminal Here"</p>
+                            <div class="tip-box" style="margin-top: 15px;">
+                                <strong>💡 Alternativa:</strong> Použijte VS Code! Otevřete složku v VS Code
+                                (<code>code .</code>) a otevřete integrovaný terminál (Ctrl+`).
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step-item">
+                        <span class="step-number">3</span>
+                        <div class="step-content">
+                            <h4>Spusťte Claude Code</h4>
+                            <p>V terminálu napište:</p>
+                            <div class="code-block small">
+                                <button class="copy-btn" data-copy="run-claude">Kopírovat</button>
+                                <pre><code id="run-claude" class="language-bash">claude-code</code></pre>
+                            </div>
+                            <p style="margin-top: 10px;">Claude Code se spustí a můžete začít psát prompty přímo do
+                                terminálu!</p>
+                        </div>
+                    </div>
+
+                    <div class="step-item">
+                        <span class="step-number">4</span>
+                        <div class="step-content">
+                            <h4>Začněte s prvním promptem</h4>
+                            <p>Napište třeba:</p>
+                            <div class="code-block small">
+                                <pre><code class="language-plaintext">Vytvoř mi jednoduchou HTML stránku s černým pozadím a zeleným nadpisem "Ahoj světe"</code></pre>
+                            </div>
+                            <p style="margin-top: 10px;">Claude vygeneruje <code>index.html</code> a můžete ho rovnou
+                                otevřít v prohlížeči!</p>
+                        </div>
+                    </div>
+
+                    <div class="step-item">
+                        <span class="step-number">5</span>
+                        <div class="step-content">
+                            <h4>Otevřete výsledek</h4>
+                            <p>Najděte vygenerovaný <code>index.html</code> ve své složce a otevřete ho v prohlížeči:
+                            </p>
+                            <ul style="margin: 10px 0 0 20px;">
+                                <li>Dvojklik na soubor, nebo</li>
+                                <li>Pravý klik → "Otevřít v prohlížeči", nebo</li>
+                                <li>Přetáhnout do okna prohlížeče</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Než začnete s CLI verzí</h4>
+                    <p>Ujistěte se, že máte nainstalované:</p>
+                    <div class="requirements-list" style="margin-top: 15px;">
+                        <div class="requirement-item" style="margin-bottom: 10px;">
+                            <span class="requirement-icon">📦</span>
+                            <div>
+                                <h4>Node.js (verze 18+)</h4>
+                                <p>Stáhněte z <a href="https://nodejs.org" target="_blank" rel="noopener">nodejs.org</a>
+                                </p>
+                                <p style="font-size: 13px; color: #888;">Ověřte: <code>node --version</code></p>
+                            </div>
+                        </div>
+                        <div class="requirement-item" style="margin-bottom: 10px;">
+                            <span class="requirement-icon">📁</span>
+                            <div>
+                                <h4>Git</h4>
+                                <p>Stáhněte z <a href="https://git-scm.com" target="_blank"
+                                        rel="noopener">git-scm.com</a></p>
+                                <p style="font-size: 13px; color: #888;">Ověřte: <code>git --version</code></p>
+                            </div>
+                        </div>
+                        <div class="requirement-item">
+                            <span class="requirement-icon">🔑</span>
+                            <div>
+                                <h4>Claude Code instalace</h4>
+                                <div class="code-block small" style="margin-top: 10px;">
+                                    <button class="copy-btn" data-copy="install-npm">Kopírovat</button>
+                                    <pre><code id="install-npm" class="language-bash">npm install -g @anthropics/claude-code</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>CLI vs Webová verze - co použít?</h3>
+                <div class="comparison-grid">
+                    <div class="comparison-item">
+                        <h4>🌐 Webová verze</h4>
+                        <p><strong>Výhody:</strong></p>
+                        <ul style="margin: 10px 0 0 20px; font-size: 14px;">
+                            <li>Žádná instalace</li>
+                            <li>Funguje všude (i na tabletu)</li>
+                            <li>Jednodušší pro začátečníky</li>
+                            <li>Vizuální rozhraní</li>
+                        </ul>
+                        <p style="margin-top: 15px;"><strong>Nevýhody:</strong></p>
+                        <ul style="margin: 10px 0 0 20px; font-size: 14px;">
+                            <li>Musíte manuálně kopírovat kód</li>
+                            <li>Méně integrace s nástroji</li>
+                        </ul>
+                    </div>
+                    <div class="comparison-item">
+                        <h4>💻 CLI verze</h4>
+                        <p><strong>Výhody:</strong></p>
+                        <ul style="margin: 10px 0 0 20px; font-size: 14px;">
+                            <li>Automaticky vytváří soubory</li>
+                            <li>Integrace s Git</li>
+                            <li>Rychlejší workflow</li>
+                            <li>Lokální kontrola</li>
+                        </ul>
+                        <p style="margin-top: 15px;"><strong>Nevýhody:</strong></p>
+                        <ul style="margin: 10px 0 0 20px; font-size: 14px;">
+                            <li>Vyžaduje instalaci</li>
+                            <li>Strmější learning curve</li>
+                            <li>Potřebujete Node.js a Git</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <h4>💡 Naše doporučení</h4>
+                    <p><strong>Pro začátečníky:</strong> Začněte s webovou verzí na <a href="https://claude.ai"
+                            target="_blank" rel="noopener">claude.ai</a> - je nejjednodušší a stačí na celý tento
+                        tutoriál.</p>
+                    <p style="margin-top: 10px;"><strong>Pro pokročilé:</strong> CLI verze urychlí váš workflow, ale
+                        není nutná pro první projekty.</p>
+                </div>
+
+                <h3>Alternativy k Claude Code</h3>
+                <p>Pokud nemáte přístup k Claude Code, můžete použít:</p>
+
+                <div class="comparison-grid">
+                    <div class="comparison-item">
+                        <h4>🤖 ChatGPT</h4>
+                        <p>GPT-4 má podobné schopnosti, ale méně kontextu pro celý projekt</p>
+                        <a href="https://chat.openai.com" target="_blank" rel="noopener">chat.openai.com</a>
+                    </div>
+                    <div class="comparison-item">
+                        <h4>✨ Cursor</h4>
+                        <p>IDE s integrovanou AI, skvělé pro začátečníky</p>
+                        <a href="https://cursor.sh" target="_blank" rel="noopener">cursor.sh</a>
+                    </div>
+                    <div class="comparison-item">
+                        <h4>🔮 GitHub Copilot</h4>
+                        <p>AI asistent přímo ve VS Code</p>
+                        <a href="https://github.com/features/copilot" target="_blank"
+                            rel="noopener">github.com/copilot</a>
+                    </div>
+                    <div class="comparison-item">
+                        <h4>🦾 Bolt.new</h4>
+                        <p>Webové IDE s AI, žádná instalace</p>
+                        <a href="https://bolt.new" target="_blank" rel="noopener">bolt.new</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: GitHub Setup -->
+        <section id="github-setup" class="content-section" data-section="github-setup">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2>GitHub Setup</h2>
+                <span class="section-time">⏱️ 3–5 minut</span>
+            </div>
+
+            <div class="section-content">
+                <p class="lead">GitHub slouží jako místo, kde budete mít uložený kód svého webu. Funguje jako záloha,
+                    historie změn a základ pro automatický deploy.</p>
+
+                <h3>Krok 1: Vytvoření účtu</h3>
+                <div class="step-by-step">
+                    <div class="step-item">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Přejděte na GitHub.com</h4>
+                            <p>Otevřete <a href="https://github.com" target="_blank" rel="noopener">github.com</a> v
+                                prohlížeči</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Klikněte na "Sign up"</h4>
+                            <p>Tlačítko najdete v pravém horním rohu</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">3</span>
+                        <div class="step-content">
+                            <h4>Vyplňte registrační formulář</h4>
+                            <p>Zadejte e-mail, heslo a uživatelské jméno</p>
+                            <div class="warning-box">
+                                <strong>⚠️ Důležité:</strong> Uživatelské jméno bude součástí URL vašich projektů (např.
+                                github.com/<strong>vase-jmeno</strong>/projekt)
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">4</span>
+                        <div class="step-content">
+                            <h4>Potvrďte e-mailovou adresu</h4>
+                            <p>Zkontrolujte inbox a klikněte na potvrzovací odkaz</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">5</span>
+                        <div class="step-content">
+                            <h4>Přeskočte onboarding</h4>
+                            <p>Klidně můžete přeskočit dotazník o vašich plánech</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Krok 2: Pochopení základních konceptů</h3>
+                <div class="concept-grid">
+                    <div class="concept-item">
+                        <h4>Repository (repozitář)</h4>
+                        <p>Složka s vaším projektem. Obsahuje všechny soubory, historii změn a nastavení.</p>
+                    </div>
+                    <div class="concept-item">
+                        <h4>Commit</h4>
+                        <p>Uložení změn do historie. Jako "save point" ve hře – můžete se k němu vrátit.</p>
+                    </div>
+                    <div class="concept-item">
+                        <h4>Push</h4>
+                        <p>Nahrání lokálních změn na GitHub. Synchronizace vašeho počítače s cloudem.</p>
+                    </div>
+                    <div class="concept-item">
+                        <h4>Public vs Private</h4>
+                        <p>Public = viditelný všem. Private = viditelný jen vám. Pro web můžete použít public.</p>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <h4>💡 Pro tip</h4>
+                    <p>Free účet je naprosto dostačující. Budete mít neomezené public i private repozitáře.</p>
+                </div>
+
+                <h3>Bezpečnostní tipy</h3>
+                <div class="security-tips">
+                    <div class="security-item">
+                        <span class="security-icon">🔒</span>
+                        <div>
+                            <h4>Nikdy neukládejte citlivá data</h4>
+                            <p>API klíče, hesla, tokeny – ty patří do .env souboru, který je v .gitignore</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <span class="security-icon">✅</span>
+                        <div>
+                            <h4>Použijte silné heslo</h4>
+                            <p>GitHub je vstupní brána k vašim projektům – chraňte ho</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <span class="security-icon">🔐</span>
+                        <div>
+                            <h4>Zvažte 2FA</h4>
+                            <p>Dvoufaktorové ověření přidá extra vrstvu zabezpečení</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Checklist for GitHub Setup -->
+                <div class="section-checklist">
+                    <h4>✓ Checklist: GitHub Setup dokončen</h4>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="github-setup" data-item="1">
+                        <span>Vytvořen GitHub účet</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="github-setup" data-item="2">
+                        <span>Potvrzena e-mailová adresa</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="github-setup" data-item="3">
+                        <span>Rozumím základním konceptům (repo, commit, push)</span>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Vercel Setup -->
+        <section id="vercel-setup" class="content-section" data-section="vercel-setup">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2>Vercel Setup</h2>
+                <span class="section-time">⏱️ 2–3 minuty</span>
+            </div>
+
+            <div class="section-content">
+                <p class="lead">Vercel se postará o hosting a automatický deploy webu. Jakmile nahrajete změny na
+                    GitHub, Vercel je automaticky nasadí online.</p>
+
+                <h3>Co je Vercel?</h3>
+                <p>Vercel je moderní hosting platforma optimalizovaná pro frontend projekty. Poskytuje:</p>
+
+                <ul class="feature-list">
+                    <li><strong>Automatický deploy</strong> – Push na GitHub = web je live během 30 sekund</li>
+                    <li><strong>Global CDN</strong> – Váš web je rychlý po celém světě</li>
+                    <li><strong>HTTPS zdarma</strong> – SSL certifikát automaticky</li>
+                    <li><strong>Preview deployments</strong> – Každý commit má vlastní preview URL</li>
+                    <li><strong>Serverless functions</strong> – Backend bez serveru</li>
+                </ul>
+
+                <h3>Krok 1: Vytvoření účtu</h3>
+                <div class="step-by-step">
+                    <div class="step-item">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Přejděte na Vercel.com</h4>
+                            <p>Otevřete <a href="https://vercel.com" target="_blank" rel="noopener">vercel.com</a></p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Klikněte na "Sign up"</h4>
+                            <p>Nebo "Start Deploying" – obojí vede k registraci</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">3</span>
+                        <div class="step-content">
+                            <h4>Zvolte "Continue with GitHub"</h4>
+                            <p>Propojení s GitHubem je nejjednodušší a doporučená cesta</p>
+                            <div class="info-box">
+                                <strong>ℹ️ Proč GitHub autorizace?</strong><br>
+                                Vercel potřebuje přístup k vašim repozitářům, aby mohl číst kód a nasazovat změny.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">4</span>
+                        <div class="step-content">
+                            <h4>Potvrďte propojení účtů</h4>
+                            <p>GitHub se vás zeptá na povolení – klikněte na "Authorize Vercel"</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">5</span>
+                        <div class="step-content">
+                            <h4>Vyberte "Personal Account"</h4>
+                            <p>Pro osobní projekty je to ideální volba</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Co nabízí Free tarif?</h3>
+                <div class="pricing-comparison">
+                    <div class="pricing-item">
+                        <h4>✅ Neomezené deployments</h4>
+                        <p>Můžete nasazovat kolik chcete</p>
+                    </div>
+                    <div class="pricing-item">
+                        <h4>✅ 100 GB bandwidth/měsíc</h4>
+                        <p>Pro menší weby naprosto stačí</p>
+                    </div>
+                    <div class="pricing-item">
+                        <h4>✅ Vlastní domény</h4>
+                        <p>Můžete připojit vlastní doménu zdarma</p>
+                    </div>
+                    <div class="pricing-item">
+                        <h4>✅ SSL certifikáty</h4>
+                        <p>HTTPS automaticky pro všechny domény</p>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <h4>💡 Důležité</h4>
+                    <p>Výchozí nastavení Vercelu NEMĚŇTE – jsou optimalizované a fungují out of the box. Framework se
+                        detekuje automaticky.</p>
+                </div>
+
+                <h3>Pochopení workflow</h3>
+                <div class="workflow-diagram">
+                    <div class="workflow-step">
+                        <span class="workflow-number">1</span>
+                        <p>Změna kódu lokálně</p>
+                    </div>
+                    <div class="workflow-arrow">→</div>
+                    <div class="workflow-step">
+                        <span class="workflow-number">2</span>
+                        <p>Git commit & push</p>
+                    </div>
+                    <div class="workflow-arrow">→</div>
+                    <div class="workflow-step">
+                        <span class="workflow-number">3</span>
+                        <p>GitHub přijme změny</p>
+                    </div>
+                    <div class="workflow-arrow">→</div>
+                    <div class="workflow-step">
+                        <span class="workflow-number">4</span>
+                        <p>Vercel detekuje push</p>
+                    </div>
+                    <div class="workflow-arrow">→</div>
+                    <div class="workflow-step">
+                        <span class="workflow-number">5</span>
+                        <p>Automatický build & deploy</p>
+                    </div>
+                    <div class="workflow-arrow">→</div>
+                    <div class="workflow-step">
+                        <span class="workflow-number">6</span>
+                        <p>Web je live! 🎉</p>
+                    </div>
+                </div>
+
+                <div class="section-checklist">
+                    <h4>✓ Checklist: Vercel Setup dokončen</h4>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="vercel-setup" data-item="1">
+                        <span>Vytvořen Vercel účet</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="vercel-setup" data-item="2">
+                        <span>Propojeno s GitHub účtem</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="vercel-setup" data-item="3">
+                        <span>Rozumím automatickému deploy workflow</span>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Vibecoding -->
+        <section id="vibecoding" class="content-section" data-section="vibecoding">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2>Vibecoding s Claude Code</h2>
+                <span class="section-time">⏱️ 15–20 minut</span>
+            </div>
+
+            <div class="section-content">
+                <p class="lead">Claude Code je ideální nástroj pro rychlý start, protože dobře pracuje s kontextem
+                    projektu. Tato část je srdcem celého procesu.</p>
+
+                <h3>Mindset pro vibecoding</h3>
+                <div class="mindset-grid">
+                    <div class="mindset-item">
+                        <h4>✅ Dělej</h4>
+                        <ul>
+                            <li>Začni jednoduše</li>
+                            <li>Iteruj rychle</li>
+                            <li>Ptej se AI na kontext</li>
+                            <li>Přijmi nedokonalost</li>
+                        </ul>
+                    </div>
+                    <div class="mindset-item error">
+                        <h4>❌ Nedělej</h4>
+                        <ul>
+                            <li>Nepřemýšlej hodinu nad strukturou</li>
+                            <li>Nepiš obří prompty najednou</li>
+                            <li>Nečekej dokonalost na první pokus</li>
+                            <li>Neřeš detaily předčasně</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Doporučený postup</h3>
+                <div class="recommended-flow">
+                    <div class="flow-step">
+                        <span class="flow-icon">1️⃣</span>
+                        <h4>Vygenerujte strukturu projektu</h4>
+                        <p>Začněte základní kostrou – HTML, CSS, hlavní soubory</p>
+                    </div>
+                    <div class="flow-step">
+                        <span class="flow-icon">2️⃣</span>
+                        <h4>Doplňte základní obsah</h4>
+                        <p>Texty, sekce, základní layout</p>
+                    </div>
+                    <div class="flow-step">
+                        <span class="flow-icon">3️⃣</span>
+                        <h4>Dolaďte drobné změny</h4>
+                        <p>Styling, responzivita, finální úpravy</p>
+                    </div>
+                </div>
+
+                <h3>Příklady dobrých promptů</h3>
+                <p>Kvalita vašeho promptu určuje kvalitu výstupu. Inspirujte se těmito příklady:</p>
+
+                <div class="prompt-examples">
+                    <div class="prompt-example">
+                        <div class="prompt-header">
+                            <span class="prompt-label good">✅ Dobrý prompt - Začátek projektu</span>
+                        </div>
+                        <div class="code-block">
+                            <button class="copy-btn" data-copy="prompt1">Kopírovat</button>
+                            <pre><code id="prompt1" class="language-plaintext">Vytvoř mi landing page pro [produkt/službu].
+
+Chci:
+- Moderní, minimalistický design
+- Hero sekce s CTA tlačítkem
+- Sekce "Jak to funguje" (3 kroky)
+- Sekce s benefity (4 body)
+- Kontaktní formulář
+- Footer s odkazy
+
+Barvy: #000000 (pozadí), #D5FE9D (akcenty)
+Font: Sans-serif, moderní
+
+Použij vanilla HTML/CSS/JS, bez frameworků.</code></pre>
+                        </div>
+                        <p class="prompt-explanation">💡 <strong>Proč je dobrý:</strong> Jasná struktura, konkrétní
+                            požadavky, definovaný design system, zmíněna technologie</p>
+                    </div>
+
+                    <div class="prompt-example">
+                        <div class="prompt-header">
+                            <span class="prompt-label good">✅ Dobrý prompt - Iterace</span>
+                        </div>
+                        <div class="code-block">
+                            <button class="copy-btn" data-copy="prompt2">Kopírovat</button>
+                            <pre><code id="prompt2" class="language-plaintext">Uprav hero sekci:
+
+1. Zvětši nadpis na 48px
+2. Přidej podnadpis pod hlavní titulek
+3. CTA tlačítko udělej výraznější - větší padding, bold text
+4. Přidej jemný gradient do pozadí (černá → tmavě šedá)
+
+Zachovej současnou responzivitu.</code></pre>
+                        </div>
+                        <p class="prompt-explanation">💡 <strong>Proč je dobrý:</strong> Konkrétní změny, číselné
+                            hodnoty, jasné požadavky, zmínka o zachování funkcionality</p>
+                    </div>
+
+                    <div class="prompt-example">
+                        <div class="prompt-header">
+                            <span class="prompt-label bad">❌ Špatný prompt</span>
+                        </div>
+                        <div class="code-block">
+                            <pre><code class="language-plaintext">Udělej mi super web který bude mít všechno co potřebuju a bude vypadat dobře a bude mít formulář a galerii a blog a bude responzivní a rychlý a SEO optimalizovaný...</code></pre>
+                        </div>
+                        <p class="prompt-explanation">❌ <strong>Proč je špatný:</strong> Příliš obecný, mnoho požadavků
+                            najednou, žádné konkrétní detaily, nejasný výsledek</p>
+                    </div>
+                </div>
+
+                <h3>Práce s kontextem</h3>
+                <p>Claude Code rozumí celému projektu. Využijte toho:</p>
+
+                <div class="code-block">
+                    <button class="copy-btn" data-copy="context1">Kopírovat</button>
+                    <pre><code id="context1" class="language-plaintext">Podívej se na styles.css a uprav barvy v celém projektu tak, aby odpovídaly této paletě:
+
+Primary: #D5FE9D
+Background: #000000
+Text: #FFFFFF
+Accent: #FF4444
+
+Zachovej všechny třídy a strukturu, jen aktualizuj barvy.</code></pre>
+                </div>
+
+                <div class="tip-box">
+                    <h4>💡 Pro tip: Mluvte s Claude jako s kolegou</h4>
+                    <p>Nejlepší výsledky dostanete, když komunikujete přirozeně. Claude rozumí kontextu, dokáže se ptát
+                        na nejasnosti a navrhovat řešení.</p>
+                </div>
+
+                <h3>Časté situace a jak je řešit</h3>
+                <div class="troubleshooting">
+                    <div class="trouble-item">
+                        <h4>🤔 "Nevím, jak začít"</h4>
+                        <p><strong>Řešení:</strong> Použijte tento univerzální prompt:</p>
+                        <div class="code-block small">
+                            <pre><code class="language-plaintext">Vytvoř mi jednoduchou landing page s těmito sekcemi: [vypište sekce]. Design chci [minimalistický/moderní/playful]. Použij vanilla HTML/CSS/JS.</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="trouble-item">
+                        <h4>😕 "Výsledek není, co jsem chtěl"</h4>
+                        <p><strong>Řešení:</strong> Iterujte konkrétními změnami:</p>
+                        <div class="code-block small">
+                            <pre><code class="language-plaintext">To není úplně ono. Změň [konkrétní element] na [konkrétní požadavek]. Chci, aby to vypadalo [popis].</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="trouble-item">
+                        <h4>🐛 "Něco nefunguje"</h4>
+                        <p><strong>Řešení:</strong> Popište chování a očekávání:</p>
+                        <div class="code-block small">
+                            <pre><code class="language-plaintext">Formulář se neodesílá po kliknutí na tlačítko. V konzoli vidím chybu [zkopírujte chybu]. Měl by [očekávané chování].</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Zlatá pravidla vibecoding</h3>
+                <div class="golden-rules">
+                    <div class="rule-item">
+                        <span class="rule-number">1</span>
+                        <div>
+                            <h4>Menší kroky = lepší kontrola</h4>
+                            <p>Raději 5 malých promptů než jeden obří</p>
+                        </div>
+                    </div>
+                    <div class="rule-item">
+                        <span class="rule-number">2</span>
+                        <div>
+                            <h4>Popisujte výsledek, ne implementaci</h4>
+                            <p>"Chci responsive menu" místo "Použij flexbox a media queries"</p>
+                        </div>
+                    </div>
+                    <div class="rule-item">
+                        <span class="rule-number">3</span>
+                        <div>
+                            <h4>Testujte průběžně</h4>
+                            <p>Po každé změně zkontrolujte výsledek v prohlížeči</p>
+                        </div>
+                    </div>
+                    <div class="rule-item">
+                        <span class="rule-number">4</span>
+                        <div>
+                            <h4>Nebojte se experimentovat</h4>
+                            <p>Máte git historii – vždy se můžete vrátit</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-checklist">
+                    <h4>✓ Checklist: Vibecoding dokončen</h4>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="vibecoding" data-item="1">
+                        <span>Vygenerována základní struktura projektu</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="vibecoding" data-item="2">
+                        <span>Doplněn obsah všech sekcí</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="vibecoding" data-item="3">
+                        <span>Web funguje lokálně v prohlížeči</span>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Úpravy -->
+        <section id="upravy" class="content-section" data-section="upravy">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2>Úpravy a ladění</h2>
+                <span class="section-time">⏱️ 10–15 minut</span>
+            </div>
+
+            <div class="section-content">
+                <p class="lead">Jakmile máte základ webu hotový, přichází fáze rychlých úprav. Zaměřte se na důležité
+                    věci, ignorujte detaily.</p>
+
+                <h3>Na co se zaměřit</h3>
+                <div class="focus-grid">
+                    <div class="focus-item priority-high">
+                        <h4>🎯 Vysoká priorita</h4>
+                        <ul>
+                            <li>Správnost textů a obsahu</li>
+                            <li>Funkčnost všech odkazů</li>
+                            <li>Responzivita na mobilu</li>
+                            <li>Čitelnost (kontrast, velikost písma)</li>
+                            <li>Fungující formuláře/CTA</li>
+                        </ul>
+                    </div>
+                    <div class="focus-item priority-low">
+                        <h4>⏸️ Nízká priorita (ignorujte)</h4>
+                        <ul>
+                            <li>Pixel-perfect design</li>
+                            <li>Výkonové optimalizace</li>
+                            <li>Animace a efekty</li>
+                            <li>Edge case scénáře</li>
+                            <li>Podpora starých prohlížečů</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Checklist úprav</h3>
+                <div class="edit-checklist">
+                    <div class="checklist-category">
+                        <h4>📝 Obsah</h4>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="1">
+                            <span>Všechny texty jsou správně (bez překlepů)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="2">
+                            <span>Nadpisy dávají smysl a lákají</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="3">
+                            <span>CTA (výzva k akci) je jasná a viditelná</span>
+                        </label>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>🎨 Design</h4>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="4">
+                            <span>Barvy jsou konzistentní</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="5">
+                            <span>Fonty jsou čitelné (min. 16px na mobilu)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="6">
+                            <span>Dostatečný kontrast mezi textem a pozadím</span>
+                        </label>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>📱 Responzivita</h4>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="7">
+                            <span>Web vypadá dobře na mobilu (otestováno)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="8">
+                            <span>Tlačítka jsou dostatečně velká pro kliknutí prstem</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="9">
+                            <span>Vodorovný scroll není potřeba</span>
+                        </label>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>🔗 Funkčnost</h4>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="10">
+                            <span>Všechny odkazy fungují</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="11">
+                            <span>Formuláře se odesílají</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="upravy" data-item="12">
+                            <span>V konzoli nejsou chyby</span>
+                        </label>
+                    </div>
+                </div>
+
+                <h3>Rychlé úpravy - Příklady promptů</h3>
+                <div class="quick-edits">
+                    <div class="quick-edit-item">
+                        <h4>Změna barev</h4>
+                        <div class="code-block small">
+                            <button class="copy-btn" data-copy="edit1">Kopírovat</button>
+                            <pre><code id="edit1" class="language-plaintext">Změň barvu všech CTA tlačítek na #FF4444 a při hover na #FF6666</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="quick-edit-item">
+                        <h4>Úprava responzivity</h4>
+                        <div class="code-block small">
+                            <button class="copy-btn" data-copy="edit2">Kopírovat</button>
+                            <pre><code id="edit2" class="language-plaintext">Na mobilu chci, aby se features grid zobrazovaly pod sebou místo vedle sebe</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="quick-edit-item">
+                        <h4>Změna velikosti textu</h4>
+                        <div class="code-block small">
+                            <button class="copy-btn" data-copy="edit3">Kopírovat</button>
+                            <pre><code id="edit3" class="language-plaintext">Zvětši nadpis H1 na 56px na desktopu a 36px na mobilu</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Testování v prohlížeči</h3>
+                <div class="browser-testing">
+                    <div class="test-step">
+                        <h4>Desktop testing</h4>
+                        <ol>
+                            <li>Otevřete web v Chrome/Firefox</li>
+                            <li>Zkuste všechny interaktivní elementy (tlačítka, odkazy, formuláře)</li>
+                            <li>Zkontrolujte vzhled při různých šířkách okna</li>
+                        </ol>
+                    </div>
+                    <div class="test-step">
+                        <h4>Mobile testing</h4>
+                        <ol>
+                            <li>Stiskněte F12 (DevTools)</li>
+                            <li>Klikněte na ikonu mobilu (Toggle device toolbar)</li>
+                            <li>Vyzkoušejte různá zařízení (iPhone, Android)</li>
+                            <li>Otestujte scroll a všechny interakce</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Pozor na "scope creep"</h4>
+                    <p>Nejčastější chyba: začnete přidávat nové funkce místo dokončení základu. <strong>Odolávejte
+                            pokušení.</strong> Nejprve dokončete a publikujte základní verzi, nové funkce můžete přidat
+                        později.</p>
+                </div>
+
+                <div class="tip-box">
+                    <h4>💡 Pravidlo 80/20</h4>
+                    <p>80% výsledku dosáhnete s 20% úsilí. Zaměřte se na ty nejdůležitější věci – zbytek může počkat na
+                        verzi 2.0.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Deploy -->
+        <section id="deploy" class="content-section" data-section="deploy">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2>Deploy na Vercel</h2>
+                <span class="section-time">⏱️ 5–10 minut</span>
+            </div>
+
+            <div class="section-content">
+                <p class="lead">Ve chvíli, kdy web funguje lokálně, je čas ho dostat online. Tento proces má dva kroky:
+                    nahrát kód na GitHub a spojit s Vercelem.</p>
+
+                <h3>Krok 1: Push na GitHub</h3>
+                <p>Claude Code vám pomůže s tímto procesem. Typicky stačí požádat:</p>
+
+                <div class="code-block">
+                    <button class="copy-btn" data-copy="deploy1">Kopírovat</button>
+                    <pre><code id="deploy1" class="language-plaintext">Nahraj tento projekt na GitHub. Vytvoř nový repozitář s názvem "muj-web" a pushn kód.</code></pre>
+                </div>
+
+                <p>Claude Code za vás provede tyto kroky:</p>
+                <div class="step-by-step">
+                    <div class="step-item">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Inicializuje git repozitář</h4>
+                            <div class="code-block small">
+                                <pre><code class="language-bash">git init</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Přidá soubory do stage</h4>
+                            <div class="code-block small">
+                                <pre><code class="language-bash">git add .</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">3</span>
+                        <div class="step-content">
+                            <h4>Vytvoří commit</h4>
+                            <div class="code-block small">
+                                <pre><code class="language-bash">git commit -m "Initial commit"</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">4</span>
+                        <div class="step-content">
+                            <h4>Vytvoří repozitář na GitHubu</h4>
+                            <p>Pomocí GitHub CLI nebo vás navede k manuálnímu vytvoření</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">5</span>
+                        <div class="step-content">
+                            <h4>Pushne kód</h4>
+                            <div class="code-block small">
+                                <pre><code class="language-bash">git push -u origin main</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <h4>ℹ️ Co je to git commit?</h4>
+                    <p>Commit je jako "save point" ve hře. Uloží aktuální stav všech souborů do historie. Díky tomu se
+                        můžete kdykoli vrátit k předchozí verzi.</p>
+                </div>
+
+                <h3>Krok 2: Import do Vercelu</h3>
+                <div class="step-by-step">
+                    <div class="step-item">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Přihlaste se do Vercelu</h4>
+                            <p>Otevřete <a href="https://vercel.com" target="_blank" rel="noopener">vercel.com</a> a
+                                přihlaste se</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Klikněte na "Add New Project"</h4>
+                            <p>Najdete ho v pravém horním rohu dashboardu</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">3</span>
+                        <div class="step-content">
+                            <h4>Importujte GitHub repozitář</h4>
+                            <p>Vercel zobrazí seznam vašich GitHub repozitářů. Najděte ten správný a klikněte na
+                                "Import"</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">4</span>
+                        <div class="step-content">
+                            <h4>Ponechte výchozí nastavení</h4>
+                            <p>Vercel automaticky detekuje framework a nastaví build příkazy. <strong>Nic
+                                    neměňte</strong>, pokud nevíte, co děláte.</p>
+                            <div class="settings-preview">
+                                <p><strong>Framework Preset:</strong> Detekováno automaticky</p>
+                                <p><strong>Build Command:</strong> (prázdné pro static)</p>
+                                <p><strong>Output Directory:</strong> . (nebo public)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">5</span>
+                        <div class="step-content">
+                            <h4>Klikněte na "Deploy"</h4>
+                            <p>Vercel začne buildovat a nasazovat váš web</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="deploy-progress">
+                    <h4>Co se děje během deploymentu?</h4>
+                    <div class="progress-steps">
+                        <div class="progress-step">
+                            <span class="step-icon">📦</span>
+                            <p><strong>Building</strong><br>Vercel stahuje kód a připravuje soubory</p>
+                        </div>
+                        <div class="progress-step">
+                            <span class="step-icon">🔧</span>
+                            <p><strong>Optimizing</strong><br>Minifikace, komprese, optimalizace obrázků</p>
+                        </div>
+                        <div class="progress-step">
+                            <span class="step-icon">🌍</span>
+                            <p><strong>Deploying</strong><br>Nahrání na CDN po celém světě</p>
+                        </div>
+                        <div class="progress-step">
+                            <span class="step-icon">✅</span>
+                            <p><strong>Ready</strong><br>Web je live!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="success-box">
+                    <h4>🎉 Hotovo! Váš web je online</h4>
+                    <p>Během 20-60 sekund získáte URL adresu ve tvaru: <code>https://vase-projekt.vercel.app</code></p>
+                </div>
+
+                <h3>Vlastní doména (volitelné)</h3>
+                <p>Pokud chcete použít vlastní doménu (např. <code>www.vase-domena.cz</code>), postupujte takto:</p>
+
+                <div class="step-by-step">
+                    <div class="step-item">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h4>Ve Vercelu otevřete Project Settings</h4>
+                            <p>Klikněte na projekt → Settings</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h4>Přejděte na sekci "Domains"</h4>
+                            <p>V levém menu najdete Domains</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">3</span>
+                        <div class="step-content">
+                            <h4>Přidejte vlastní doménu</h4>
+                            <p>Klikněte "Add" a zadejte doménu (např. <code>www.vase-domena.cz</code>)</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">4</span>
+                        <div class="step-content">
+                            <h4>Zkopírujte DNS záznamy</h4>
+                            <p>Vercel zobrazí potřebné záznamy:</p>
+                            <div class="dns-records">
+                                <p><code>A</code> záznam: <code>76.76.21.21</code></p>
+                                <p><code>CNAME</code> záznam pro <code>www</code>: <code>cname.vercel-dns.com</code></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">5</span>
+                        <div class="step-content">
+                            <h4>Nastavte DNS u registrátora</h4>
+                            <p>Přihlaste se k registrátorovi domény (Wedos, Forpsi, GoDaddy...) a přidejte tyto záznamy
+                            </p>
+                            <div class="warning-box">
+                                <strong>⏱️ Pozor:</strong> Propagace DNS může trvat 5 minut až 48 hodin (typicky 1-2
+                                hodiny)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <h4>🔒 SSL certifikát</h4>
+                    <p>Vercel automaticky:</p>
+                    <ul>
+                        <li>Vystaví SSL certifikát (HTTPS)</li>
+                        <li>Zapne automatický redirect z HTTP na HTTPS</li>
+                        <li>Obnovuje certifikát před vypršením</li>
+                    </ul>
+                    <p>Nemusíte nic řešit – vše funguje automaticky! ✨</p>
+                </div>
+
+                <h3>Automatické deployments</h3>
+                <p>Od této chvíle platí: <strong>Push na GitHub = automatický deploy</strong></p>
+
+                <div class="auto-deploy-flow">
+                    <div class="flow-item">
+                        <h4>1. Změníte kód lokálně</h4>
+                        <p>Upravíte soubory ve VS Code / Claude Code</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-item">
+                        <h4>2. Commit & Push</h4>
+                        <div class="code-block small">
+                            <pre><code class="language-bash">git add .
+git commit -m "Update homepage"
+git push</code></pre>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-item">
+                        <h4>3. Vercel detekuje změnu</h4>
+                        <p>Webhook z GitHubu triggne nový build</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-item">
+                        <h4>4. Web je aktualizován</h4>
+                        <p>Za 30-60 sekund vidíte změny live</p>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <h4>💡 Preview Deployments</h4>
+                    <p>Každý commit na vedlejší branch dostane vlastní preview URL. Můžete testovat změny před mergem do
+                        main.</p>
+                </div>
+
+                <div class="section-checklist">
+                    <h4>✓ Checklist: Deploy dokončen</h4>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="deploy" data-item="1">
+                        <span>Kód nahrán na GitHub</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="deploy" data-item="2">
+                        <span>Projekt importován do Vercelu</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="deploy" data-item="3">
+                        <span>Web je dostupný na Vercel URL</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="deploy" data-item="4">
+                        <span>(Volitelné) Vlastní doména nastavena</span>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Kontrola -->
+        <section id="kontrola" class="content-section" data-section="kontrola">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2>Kontrola a testování</h2>
+                <span class="section-time">⏱️ 5–10 minut</span>
+            </div>
+
+            <div class="section-content">
+                <p class="lead">Poslední krok před sdílením: důkladná kontrola, že vše funguje jak má.</p>
+
+                <h3>Kontrolní checklist</h3>
+                <div class="final-checklist">
+                    <div class="checklist-category">
+                        <h4>📄 Obsah a text</h4>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="1">
+                            <span>Žádné překlepy v textech</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="2">
+                            <span>Všechny placeholder texty nahrazeny</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="3">
+                            <span>Kontaktní údaje správné (email, telefon)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="4">
+                            <span>Meta tagy vyplněné (title, description)</span>
+                        </label>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>🔗 Odkazy a navigace</h4>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="5">
+                            <span>Všechny interní odkazy fungují</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="6">
+                            <span>Externí odkazy otevírají v nové záložce</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="7">
+                            <span>Menu funguje na mobilu</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="8">
+                            <span>Smooth scroll na sekce funguje</span>
+                        </label>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>📱 Mobile & Desktop</h4>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="9">
+                            <span>Otestováno na mobilu (iPhone/Android)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="10">
+                            <span>Otestováno na desktopu (Chrome, Firefox)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="11">
+                            <span>Není horizontální scroll</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="12">
+                            <span>Obrázky se načítají správně</span>
+                        </label>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>⚙️ Funkčnost</h4>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="13">
+                            <span>Formuláře odesílají data</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="14">
+                            <span>CTA tlačítka fungují</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="15">
+                            <span>V konzoli nejsou chyby (F12)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="16">
+                            <span>Favicon se zobrazuje</span>
+                        </label>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h4>🔒 Bezpečnost & GDPR</h4>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="17">
+                            <span>HTTPS funguje (zelený zámek)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="18">
+                            <span>Cookie lišta zobrazena (pokud sledujete)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox" class="progress-check" data-section="kontrola" data-item="19">
+                            <span>Žádné API klíče v kódu (vše v .env)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <h3>Rychlý test - 5 minut</h3>
+                <div class="quick-test">
+                    <div class="test-scenario">
+                        <h4>🖥️ Desktop test</h4>
+                        <ol>
+                            <li>Otevřete web ve 2-3 prohlížečích</li>
+                            <li>Proklikejte všechny sekce</li>
+                            <li>Vyzkoušejte formulář</li>
+                            <li>Zkontrolujte konzoli (F12) - nesmí být červené chyby</li>
+                        </ol>
+                    </div>
+                    <div class="test-scenario">
+                        <h4>📱 Mobile test</h4>
+                        <ol>
+                            <li>Otevřete DevTools (F12)</li>
+                            <li>Klikněte na ikonu mobilu</li>
+                            <li>Vyzkoušejte iPhone i Android rozlišení</li>
+                            <li>Otestujte scroll a dotykové ovládání</li>
+                            <li>Ideálně otestujte i na reálném mobilu</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <h3>Nástroje pro pokročilé testování</h3>
+                <div class="tools-grid">
+                    <div class="tool-item">
+                        <h4>🔍 Google PageSpeed Insights</h4>
+                        <p>Zkontroluje rychlost a SEO</p>
+                        <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener">pagespeed.web.dev</a>
+                    </div>
+                    <div class="tool-item">
+                        <h4>📊 Google Search Console</h4>
+                        <p>Sledování indexace ve vyhledávání</p>
+                        <a href="https://search.google.com/search-console" target="_blank"
+                            rel="noopener">search.google.com</a>
+                    </div>
+                    <div class="tool-item">
+                        <h4>🎨 Lighthouse (Chrome)</h4>
+                        <p>Audit výkonu, přístupnosti, SEO</p>
+                        <p><em>F12 → Lighthouse tab</em></p>
+                    </div>
+                    <div class="tool-item">
+                        <h4>📱 BrowserStack</h4>
+                        <p>Test na reálných zařízeních</p>
+                        <a href="https://www.browserstack.com/" target="_blank" rel="noopener">browserstack.com</a>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <h4>💡 Tip: Požádejte kamaráda</h4>
+                    <p>Nejlepší test je nechat někoho jiného projít váš web. Uvidíte věci, které jste přehlédli. Fresh
+                        eyes = fresh perspective.</p>
+                </div>
+
+                <h3>Co dělat, když najdete chybu?</h3>
+                <div class="error-flow">
+                    <div class="error-step">
+                        <h4>1. Opravte lokálně</h4>
+                        <p>Upravte kód ve VS Code / Claude Code</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="error-step">
+                        <h4>2. Otestujte znovu</h4>
+                        <p>Ověřte, že oprava funguje</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="error-step">
+                        <h4>3. Commit & Push</h4>
+                        <p>Nahrajte na GitHub</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="error-step">
+                        <h4>4. Vercel deploy</h4>
+                        <p>Za 30s je oprava live</p>
+                    </div>
+                </div>
+
+                <div class="success-box">
+                    <h4>✅ Vše v pořádku?</h4>
+                    <p>Gratulujeme! Váš web je připravený ke sdílení se světem. 🎉</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Závěr -->
+        <section id="zaver" class="content-section" data-section="zaver">
+            <div class="section-header">
+                <span class="section-number">08</span>
+                <h2>Závěr a další kroky</h2>
+            </div>
+
+            <div class="section-content">
+                <p class="lead">Vibecoding není náhrada vývoje, ale extrémně silný nástroj pro rychlý start. Jakmile
+                    jednou spustíte web za hodinu, změní se způsob, jakým nad digitálními projekty přemýšlíte.</p>
+
+                <div class="key-takeaways">
+                    <h3>Klíčové poznatky</h3>
+                    <div class="takeaway-grid">
+                        <div class="takeaway-item">
+                            <span class="takeaway-icon">🚀</span>
+                            <div>
+                                <h4>Rychlost > Dokonalost</h4>
+                                <p>Funkční web dnes je lepší než perfektní web za měsíc</p>
+                            </div>
+                        </div>
+                        <div class="takeaway-item">
+                            <span class="takeaway-icon">🔄</span>
+                            <div>
+                                <h4>Iterace je klíč</h4>
+                                <p>Malé kroky, časté zlepšování, neustálý feedback</p>
+                            </div>
+                        </div>
+                        <div class="takeaway-item">
+                            <span class="takeaway-icon">🤖</span>
+                            <div>
+                                <h4>AI jako partner</h4>
+                                <p>Claude Code není jen nástroj – je to spolupracovník</p>
+                            </div>
+                        </div>
+                        <div class="takeaway-item">
+                            <span class="takeaway-icon">📦</span>
+                            <div>
+                                <h4>Ship early, ship often</h4>
+                                <p>Publikujte brzy, získávejte zpětnou vazbu, vylepšujte</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Co dělat dál?</h3>
+                <div class="next-steps">
+                    <div class="next-step-item">
+                        <h4>1. Sdílejte svůj web</h4>
+                        <p>Pošlete odkaz přátelům, kolegům, na sociální sítě. Získejte první feedback.</p>
+                    </div>
+                    <div class="next-step-item">
+                        <h4>2. Sledujte metriky</h4>
+                        <p>Přidejte Google Analytics nebo Vercel Analytics. Sledujte, jak návštěvníci web používají.</p>
+                    </div>
+                    <div class="next-step-item">
+                        <h4>3. Iterujte na základě dat</h4>
+                        <p>Zjistěte, co funguje a co ne. Upravte obsah, design, strukturu.</p>
+                    </div>
+                    <div class="next-step-item">
+                        <h4>4. Přidejte další funkce</h4>
+                        <p>Blog, e-commerce, API integrace – postupně rozšiřujte funkcionalitu.</p>
+                    </div>
+                </div>
+
+                <h3>Nejčastější chyby (a jak se jim vyhnout)</h3>
+                <div class="mistakes-grid">
+                    <div class="mistake-item">
+                        <h4>❌ Příliš složité prompty</h4>
+                        <p><strong>Řešení:</strong> Rozdělte na menší části. "Udělej mi celý web" → "Udělej hero sekci"
+                        </p>
+                    </div>
+                    <div class="mistake-item">
+                        <h4>❌ Neustálé přepisování projektu</h4>
+                        <p><strong>Řešení:</strong> Iterujte místo kompletního přepisování. Malé změny, ne big bang.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <h4>❌ Nejasný cíl webu</h4>
+                        <p><strong>Řešení:</strong> Před začátkem si odpovězte: "Co má web dělat? Komu slouží?"</p>
+                    </div>
+                    <div class="mistake-item">
+                        <h4>❌ Honba za dokonalostí</h4>
+                        <p><strong>Řešení:</strong> Nastavte si deadline. "Web musí být live do 60 minut. Zbytek
+                            později."</p>
+                    </div>
+                    <div class="mistake-item">
+                        <h4>❌ Netrpělivost při DNS změnách</h4>
+                        <p><strong>Řešení:</strong> DNS propagace trvá čas. Pockejte 1-2 hodiny, pak kontrolujte.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <h4>❌ Ignorování mobilní verze</h4>
+                        <p><strong>Řešení:</strong> 70% návštěvníků je z mobilu. Testujte mobile-first.</p>
+                    </div>
+                </div>
+
+                <h3>Pokročilé techniky vibecoding</h3>
+                <div class="advanced-techniques">
+                    <div class="technique-item">
+                        <h4>🎯 Prompt chaining</h4>
+                        <p>Spojování promptů do logické sekvence. První prompt vytvoří strukturu, druhý přidá obsah,
+                            třetí styling.</p>
+                    </div>
+                    <div class="technique-item">
+                        <h4>🔍 Context awareness</h4>
+                        <p>Využijte toho, že Claude Code vidí celý projekt. "Použij stejný styl jako v hero sekci" místo
+                            opisování CSS.</p>
+                    </div>
+                    <div class="technique-item">
+                        <h4>📚 Component thinking</h4>
+                        <p>Přemýšlejte v komponentách. "Vytvoř reusable card komponentu" → použijete vícekrát.</p>
+                    </div>
+                    <div class="technique-item">
+                        <h4>🔄 Feedback loop</h4>
+                        <p>Po každé změně: test → feedback → úprava. Rychlé iterace = rychlý pokrok.</p>
+                    </div>
+                </div>
+
+                <h3>Užitečné zdroje</h3>
+                <div class="resources-grid">
+                    <div class="resource-item">
+                        <h4>📘 Dokumentace</h4>
+                        <ul>
+                            <li><a href="https://claude.ai" target="_blank" rel="noopener">Claude AI</a></li>
+                            <li><a href="https://docs.github.com" target="_blank" rel="noopener">GitHub Docs</a></li>
+                            <li><a href="https://vercel.com/docs" target="_blank" rel="noopener">Vercel Docs</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-item">
+                        <h4>🎓 Učení</h4>
+                        <ul>
+                            <li><a href="https://www.freecodecamp.org/" target="_blank" rel="noopener">FreeCodeCamp</a>
+                            </li>
+                            <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a>
+                            </li>
+                            <li><a href="https://web.dev/" target="_blank" rel="noopener">web.dev by Google</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-item">
+                        <h4>🛠️ Nástroje</h4>
+                        <ul>
+                            <li><a href="https://code.visualstudio.com/" target="_blank" rel="noopener">VS Code</a></li>
+                            <li><a href="https://www.figma.com/" target="_blank" rel="noopener">Figma (design)</a></li>
+                            <li><a href="https://analytics.google.com/" target="_blank" rel="noopener">Google
+                                    Analytics</a></li>
+                        </ul>
+                    </div>
+                    <div class="resource-item">
+                        <h4>🎨 Inspirace</h4>
+                        <ul>
+                            <li><a href="https://www.awwwards.com/" target="_blank" rel="noopener">Awwwards</a></li>
+                            <li><a href="https://dribbble.com/" target="_blank" rel="noopener">Dribbble</a></li>
+                            <li><a href="https://land-book.com/" target="_blank" rel="noopener">Land-book</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="final-message">
+                    <h3>Začněte jednoduše. Zbytek přijde cestou.</h3>
+                    <p class="final-quote">"The best time to plant a tree was 20 years ago. The second best time is
+                        now."</p>
+                    <p>To samé platí pro váš web. Nejlepší čas na start byl včera. Druhý nejlepší čas je teď.</p>
+                </div>
+
+                <div class="cta-box">
+                    <h4>Máte dotazy nebo potřebujete pomoc?</h4>
+                    <p>Napište nám svůj [prompt] na <a href="mailto:hello@niftyminds.cz">hello@niftyminds.cz</a></p>
+                    <div class="cta-buttons">
+                        <a href="https://www.niftyminds.cz" target="_blank" rel="noopener"
+                            class="cta-btn primary">Navštivte Nifty Minds</a>
+                        <a href="https://www.instagram.com/niftyminds.cz/" target="_blank" rel="noopener"
+                            class="cta-btn secondary">Sledujte nás na Instagramu</a>
+                    </div>
+                </div>
+
+                <div class="final-checklist">
+                    <h4>🎉 Gratulujeme! Dokončili jste průvodce</h4>
+                    <p>Teď je čas vyrazit a vytvořit něco úžasného.</p>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="zaver" data-item="1">
+                        <span>Přečetl jsem celý průvodce</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="zaver" data-item="2">
+                        <span>Vytvořil jsem svůj první web pomocí vibecoding</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="zaver" data-item="3">
+                        <span>Web je publikovaný a sdílený</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" class="progress-check" data-section="zaver" data-item="4">
+                        <span>Plánuji další iterace a vylepšení</span>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="guide-footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/src/logos/logo-Nifty-Minds-RGB-G.png" alt="Nifty Minds" width="150">
+                    <p>AI first agentura</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Odkazy</h4>
+                    <ul>
+                        <li><a href="https://www.niftyminds.cz" target="_blank" rel="noopener">www.niftyminds.cz</a>
+                        </li>
+                        <li><a href="https://www.instagram.com/niftyminds.cz/" target="_blank"
+                                rel="noopener">Instagram</a></li>
+                        <li><a href="mailto:hello@niftyminds.cz">hello@niftyminds.cz</a></li>
+                    </ul>
+                </div>
+                <div class="footer-resources">
+                    <h4>Zdroje</h4>
+                    <ul>
+                        <li><a href="https://claude.ai" target="_blank" rel="noopener">Claude AI</a></li>
+                        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a href="https://vercel.com" target="_blank" rel="noopener">Vercel</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Nifty Minds. Vytvořeno s pomocí vibecoding ✨</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Prism.js for syntax highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="prirucka.js"></script>
+</body>
+
+</html>
