@@ -277,7 +277,7 @@ body {
     gap: 10px;
 }
 
-.form-group label {
+.form-group label:not(.checkbox-label) {
     font-size: 0.95rem;
     font-weight: 600;
     color: var(--color-green);
@@ -319,9 +319,11 @@ body {
     align-items: flex-start;
     gap: 12px;
     cursor: pointer;
-    font-size: 12px;
+    font-size: 12px !important;
     color: rgba(255, 255, 255, 0.8);
-    text-transform: none;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    font-weight: normal !important;
 }
 
 .checkbox-label input[type="checkbox"] {
