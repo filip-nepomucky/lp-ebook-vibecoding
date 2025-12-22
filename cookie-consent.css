@@ -1,0 +1,119 @@
+/* Cookie Consent Banner */
+#cookie-consent-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(10px);
+    border-top: 2px solid var(--color-green, #D5FE9D);
+    padding: 20px;
+    z-index: 9999;
+    animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.cookie-consent-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.cookie-consent-text {
+    flex: 1;
+    color: #fff;
+}
+
+.cookie-consent-text p {
+    margin: 0 0 8px 0;
+    line-height: 1.5;
+}
+
+.cookie-consent-text p:last-child {
+    margin-bottom: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.cookie-consent-text strong {
+    color: var(--color-green, #D5FE9D);
+    font-size: 18px;
+}
+
+.cookie-consent-buttons {
+    display: flex;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.cookie-btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.cookie-btn-accept {
+    background: var(--color-green, #D5FE9D);
+    color: #000;
+}
+
+.cookie-btn-accept:hover {
+    background: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(213, 254, 157, 0.3);
+}
+
+.cookie-btn-reject {
+    background: transparent;
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.cookie-btn-reject:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .cookie-consent-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .cookie-consent-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .cookie-btn {
+        width: 100%;
+    }
+
+    .cookie-consent-text strong {
+        font-size: 16px;
+    }
+
+    .cookie-consent-text p:last-child {
+        font-size: 13px;
+    }
+}
