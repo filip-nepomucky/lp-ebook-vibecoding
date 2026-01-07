@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Živý webinář: Jak postavit live web za 60 minut - od nápadu po ostrý web pomocí AI.">
+    <title>Jak vytvořit live web za 60 minut | Živý webinář zdarma</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vibecoding.niftyminds.agency/webinar">
+    <meta property="og:title" content="Jak vytvořit live web za 60 minut">
+    <meta property="og:description" content="Živý webinář - postavíme skutečný web od nuly za hodinu pomocí AI.">
+    <meta property="og:image" content="https://vibecoding.niftyminds.agency/og-image-vibecoding.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://vibecoding.niftyminds.agency/webinar">
+    <meta property="twitter:title" content="Jak vytvořit live web za 60 minut">
+    <meta property="twitter:description" content="Živý webinář - postavíme skutečný web od nuly za hodinu pomocí AI.">
+    <meta property="twitter:image" content="https://vibecoding.niftyminds.agency/og-image-vibecoding.png">
+
+    <!-- Google Analytics 4 with Consent Mode -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-43YSCMF3NS"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        // Set default consent to denied (will be updated by cookie-consent.js)
+        gtag('consent', 'default', {
+            'analytics_storage': 'denied',
+            'ad_storage': 'denied',
+            'wait_for_update': 500
+        });
+
+        gtag('config', 'G-43YSCMF3NS', {
+            'anonymize_ip': true
+        });
+    </script>
+
+    <!-- Meta Pixel with Consent Mode -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+
+        // Initialize pixel
+        fbq('init', '1073004920633696', {
+            autoConfig: false,
+            debug: false
+        });
+    </script>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="cookie-consent.css">
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="webinar.css">
+</head>
+<body>
+    <!-- Background Code Pattern - Scrolling like movie credits -->
+    <div class="code-background"></div>
+
+    <!-- Pixel Art Characters -->
+    <div class="pixel-char pixel-char-1">
+        <svg width="60" height="60" viewBox="0 0 60 60">
+            <rect x="15" y="10" width="10" height="10" fill="#D5FE9D"/>
+            <rect x="35" y="10" width="10" height="10" fill="#D5FE9D"/>
+            <rect x="10" y="20" width="40" height="20" fill="#D5FE9D"/>
+            <rect x="5" y="40" width="15" height="10" fill="#D5FE9D"/>
+            <rect x="40" y="40" width="15" height="10" fill="#D5FE9D"/>
+            <rect x="20" y="25" width="5" height="5" fill="#000"/>
+            <rect x="35" y="25" width="5" height="5" fill="#000"/>
+        </svg>
+    </div>
+
+    <div class="pixel-char pixel-char-2">
+        <svg width="60" height="60" viewBox="0 0 60 60">
+            <rect x="15" y="10" width="10" height="10" fill="#D5FE9D"/>
+            <rect x="35" y="10" width="10" height="10" fill="#D5FE9D"/>
+            <rect x="10" y="20" width="40" height="20" fill="#D5FE9D"/>
+            <rect x="5" y="40" width="15" height="10" fill="#D5FE9D"/>
+            <rect x="40" y="40" width="15" height="10" fill="#D5FE9D"/>
+            <rect x="20" y="25" width="5" height="5" fill="#000"/>
+            <rect x="35" y="25" width="5" height="5" fill="#000"/>
+        </svg>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="src/logos/logo-Nifty-Minds-RGB-G.png" alt="Nifty Minds" />
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Otevřít menu">☰</button>
+            <ul class="nav-links">
+                <button class="mobile-menu-close" aria-label="Zavřít menu">✕</button>
+                <li><a href="/index.html">Ebook zdarma</a></li>
+                <li><a href="/webinar.html">Webinář zdarma</a></li>
+                <li><a href="#" class="nav-cta">Placený kurz</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="nav-overlay"></div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1 class="title-main">Jak vytvořit live web za 60 minut</h1>
+            <h2 class="subtitle">Živý webinář, kde postavíme skutečný web od nápadu po nasazení</h2>
+
+            <div class="webinar-date">
+                <span class="date-icon">📅</span>
+                <span class="date-text">15. února 2025 | 10:00 - 11:00</span>
+            </div>
+
+            <a href="#registration" class="cta-button">
+                <span>Registrovat se zdarma</span>
+                <span class="arrow">→</span>
+            </a>
+        </section>
+
+        <!-- Quick Benefits -->
+        <section class="quick-benefits">
+            <div class="benefit-card">
+                <div class="benefit-icon">⏱️</div>
+                <div class="benefit-text">
+                    <strong>60 minut</strong>
+                    <span>live budování</span>
+                </div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">🎯</div>
+                <div class="benefit-text">
+                    <strong>Reálný web</strong>
+                    <span>ne jen demo</span>
+                </div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">💻</div>
+                <div class="benefit-text">
+                    <strong>Pomocí AI</strong>
+                    <span>bez kódování</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- What You'll Learn -->
+        <section class="content-section">
+            <h3 class="section-title">Co uvidíte na vlastní oči</h3>
+            <div class="learning-outcomes">
+                <div class="outcome-item">
+                    <span class="outcome-icon">✅</span>
+                    <p>Jak z nápadu vznikne živý web během jedné hodiny</p>
+                </div>
+                <div class="outcome-item">
+                    <span class="outcome-icon">✅</span>
+                    <p>Jak efektivně komunikovat s AI při tvorbě webu</p>
+                </div>
+                <div class="outcome-item">
+                    <span class="outcome-icon">✅</span>
+                    <p>Jak nasadit web na produkci a zpřístupnit ho světu</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Target Audience -->
+        <section class="content-section audience-section">
+            <div class="audience-grid">
+                <div class="audience-column">
+                    <h3 class="section-title">Pro koho je webinář</h3>
+                    <div class="audience-list">
+                        <div class="audience-item">
+                            <span class="audience-icon">✅</span>
+                            <p>Máte nápad na web, ale neumíte programovat</p>
+                        </div>
+                        <div class="audience-item">
+                            <span class="audience-icon">✅</span>
+                            <p>Chcete rychle validovat byznys nápad</p>
+                        </div>
+                        <div class="audience-item">
+                            <span class="audience-icon">✅</span>
+                            <p>Potřebujete postavit web za víkend</p>
+                        </div>
+                        <div class="audience-item">
+                            <span class="audience-icon">✅</span>
+                            <p>Zajímá vás, jak AI mění tvorbu webů</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="audience-column">
+                    <h3 class="section-title">Není pro vás, pokud</h3>
+                    <div class="audience-list">
+                        <div class="audience-item not-for">
+                            <span class="audience-icon">❌</span>
+                            <p>Hledáte kurz programování</p>
+                        </div>
+                        <div class="audience-item not-for">
+                            <span class="audience-icon">❌</span>
+                            <p>Chcete stavět komplexní systémy</p>
+                        </div>
+                        <div class="audience-item not-for">
+                            <span class="audience-icon">❌</span>
+                            <p>Nechcete vidět i limity AI</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Author Section -->
+        <section class="content-section author-section">
+            <h3 class="section-title">Kdo vás povede webinářem</h3>
+
+            <div class="author-card">
+                <div class="author-image">
+                    <div class="author-placeholder">
+                        <svg width="120" height="120" viewBox="0 0 120 120">
+                            <rect width="120" height="120" fill="rgba(213, 254, 157, 0.1)" rx="60"/>
+                            <circle cx="60" cy="45" r="20" fill="#D5FE9D"/>
+                            <path d="M 30 100 Q 60 70, 90 100" fill="#D5FE9D"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="author-content">
+                    <h4 class="author-name">[Jméno Příjmení]</h4>
+                    <p class="author-title">Founder, Nifty Minds</p>
+                    <p class="author-bio">
+                        Pomáhám firmám a podnikatelům rychle validovat nápady a stavět funkční weby pomocí AI. Za poslední rok jsem s klienty postavil 20+ webů - od landing pages přes e-shopy po interní nástroje.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section class="content-section">
+            <h3 class="section-title">Jak bude webinář vypadat</h3>
+
+            <div class="schedule">
+                <div class="schedule-item">
+                    <div class="schedule-number">1.</div>
+                    <div class="schedule-content">
+                        <h5>Úvod: Jak AI mění tvorbu webů</h5>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-number">2.</div>
+                    <div class="schedule-content">
+                        <h5>Live budování: Od nápadu k živému webu</h5>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-number">3.</div>
+                    <div class="schedule-content">
+                        <h5>Nasazení: Web na produkci a dostupný světu</h5>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-number">4.</div>
+                    <div class="schedule-content">
+                        <h5>Q&A: Vaše otázky a diskuze</h5>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="content-section faq-section">
+            <h3 class="section-title">Časté otázky</h3>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Potřebuji nějaké znalosti programování?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ne. Ukážeme vám, jak postavit web pomocí AI bez nutnosti psát kód. Stačí umět popsat, co chcete.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Co budu potřebovat?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Jen prohlížeč a připojení na internet. Nic neinstalujete, všechno běží online.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Bude to opravdu funkční web?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ano! Postavíme skutečný web, nasadíme ho na produkci a bude dostupný na vlastní URL adrese.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Platí se za webinář?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ne, webinář je zcela zdarma.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Section -->
+        <section class="form-section" id="registration">
+            <div class="form-container">
+                <h3 class="form-title">Připraveni vidět AI v akci?</h3>
+                <p class="form-subtitle">Registrace je otevřena. Míst je omezený počet (max. 100 účastníků), abyste všichni viděli na screen a měli prostor na otázky.</p>
+
+                <form id="webinarForm" class="ebook-form">
+                    <div class="form-group">
+                        <label for="name">Jméno a příjmení</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                            placeholder="Petr Novák"
+                        />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mailová adresa</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            placeholder="petr@example.com"
+                        />
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input
+                                type="checkbox"
+                                id="consent"
+                                name="consent"
+                                required
+                            />
+                            <span>Souhlasím se zpracováním osobních údajů pro marketingové účely</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span>Zaregistrovat se zdarma</span>
+                        <span class="arrow">→</span>
+                    </button>
+                </form>
+
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="success-icon">✓</div>
+                    <h4>Děkujeme za registraci!</h4>
+                    <p>Potvrzení a odkaz na webinář jsme vám odeslali na váš e-mail. Zkontrolujte prosím i složku spam.</p>
+                </div>
+
+                <div class="registration-reason">
+                    <a href="#registration" class="reason-link">
+                        Protože chci zjistit, jak vytvořit live web od nuly za 60 minut
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>© 2024 Nifty Minds</p>
+                <div class="footer-links">
+                    <a href="https://www.niftyminds.cz" target="_blank">www.niftyminds.cz</a>
+                    <span class="separator">|</span>
+                    <a href="https://www.instagram.com/niftyminds.cz/" target="_blank">Instagram</a>
+                    <span class="separator">|</span>
+                    <a href="mailto:hello@niftyminds.cz">hello@niftyminds.cz</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="cookie-consent.js"></script>
+    <script src="navigation.js"></script>
+    <script src="webinar.js"></script>
+</body>
+</html>

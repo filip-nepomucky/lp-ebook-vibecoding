@@ -63,6 +63,7 @@
 
     <!-- Cookie Consent -->
     <link rel="stylesheet" href="cookie-consent.css">
+    <link rel="stylesheet" href="navigation.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -94,12 +95,25 @@
         </svg>
     </div>
 
+    <!-- Navigation -->
+    <nav class="main-navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="src/logos/logo-Nifty-Minds-RGB-G.png" alt="Nifty Minds" />
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Otevřít menu">☰</button>
+            <ul class="nav-links">
+                <button class="mobile-menu-close" aria-label="Zavřít menu">✕</button>
+                <li><a href="/index.html">Ebook zdarma</a></li>
+                <li><a href="/webinar.html">Webinář zdarma</a></li>
+                <li><a href="#" class="nav-cta">Placený kurz</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="nav-overlay"></div>
+
     <!-- Main Content -->
     <div class="container">
-        <!-- Logo -->
-        <div class="logo">
-            <img src="src/logos/logo-Nifty-Minds-RGB-G.png" alt="Nifty Minds" />
-        </div>
 
         <!-- Hero Section -->
         <section class="hero">
@@ -199,6 +213,7 @@
     </div>
 
     <script src="cookie-consent.js"></script>
+    <script src="navigation.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
