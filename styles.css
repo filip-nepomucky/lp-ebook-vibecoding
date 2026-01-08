@@ -18,13 +18,14 @@ body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     background-color: var(--color-black);
     color: var(--color-white);
-    line-height: 1.6;
+    line-height: 1.7;
     overflow-x: hidden;
     position: relative;
     min-height: 100vh;
+    letter-spacing: -0.01em;
 }
 
-/* Code Background - Infinite scrolling on sides */
+/* Modern Clean Background */
 .code-background {
     position: fixed;
     top: 0;
@@ -34,103 +35,65 @@ body {
     z-index: 0;
     pointer-events: none;
     overflow: hidden;
-    display: flex;
-    justify-content: space-between;
+    background: radial-gradient(ellipse at top, rgba(213, 254, 157, 0.03) 0%, transparent 50%),
+                radial-gradient(ellipse at bottom, rgba(213, 254, 157, 0.02) 0%, transparent 50%);
 }
 
-.code-background::before,
+/* Subtle animated gradient orbs */
+.code-background::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 80%;
+    height: 80%;
+    background: radial-gradient(circle, rgba(213, 254, 157, 0.06) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: floatOrb 20s ease-in-out infinite;
+}
+
 .code-background::after {
     content: '';
     position: absolute;
-    width: 20%;
-    height: 200%;
-    font-family: 'Courier New', monospace;
-    color: var(--color-green);
-    opacity: 0.18;
-    font-size: 13px;
-    line-height: 1.6;
-    white-space: pre;
-    overflow: hidden;
+    bottom: -40%;
+    left: -10%;
+    width: 70%;
+    height: 70%;
+    background: radial-gradient(circle, rgba(213, 254, 157, 0.04) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: floatOrb 25s ease-in-out infinite reverse;
 }
 
-/* Left side scrolling code */
-.code-background::before {
-    left: 0;
-    top: 0;
-    content: 'const vibeCoding = () => {\A  const flow = findYourRhythm();\A  const focus = deepWork(true);\A  return flow + focus;\A};\A\Afunction createMagic(code, passion) {\A  if (passion > 0) {\A    return code.map(line => {\A      return transform(line);\A    }).filter(isBeautiful);\A  }\A}\A\Aclass Developer {\A  constructor(mindset) {\A    this.vibe = "creative";\A    this.flow = new FlowState();\A    this.passion = Infinity;\A  }\A}\A\Awhile (learning) {\A  const knowledge = absorb();\A  const skills = practice();\A  level.up();\A}\A\Aasync function buildDreams() {\A  const idea = await brainstorm();\A  const plan = design(idea);\A  const reality = await execute(plan);\A  return reality;\A}\A\Aconst codePoetry = {\A  beauty: true,\A  elegance: "simple",\A  power: "infinite"\A};\A\Afor (let dream of dreams) {\A  if (dream.isPossible()) {\A    await makeItReal(dream);\A  }\A}\A\Aconst inspiration = await findInspiration();\Aconst creativity = unleash(inspiration);\Aconst masterpiece = build(creativity);\A\Aexport default {\A  vibe: "coding",\A  mode: "flow",\A  energy: "high",\A  create: () => magic\A};\A\Aconst vibeCoding = () => {\A  const flow = findYourRhythm();\A  const focus = deepWork(true);\A  return flow + focus;\A};\A\Afunction createMagic(code, passion) {\A  if (passion > 0) {\A    return code.map(line => {\A      return transform(line);\A    }).filter(isBeautiful);\A  }\A}\A\Aclass Developer {\A  constructor(mindset) {\A    this.vibe = "creative";\A    this.flow = new FlowState();\A    this.passion = Infinity;\A  }\A}\A\Awhile (learning) {\A  const knowledge = absorb();\A  const skills = practice();\A  level.up();\A}\A\Aasync function buildDreams() {\A  const idea = await brainstorm();\A  const plan = design(idea);\A  const reality = await execute(plan);\A  return reality;\A}\A';
-    animation: scrollUpInfinite 60s linear infinite;
-    padding: 20px;
-}
-
-/* Right side scrolling code */
-.code-background::after {
-    right: 0;
-    top: 0;
-    content: 'export default {\A  vibe: "coding",\A  mode: "flow",\A  energy: "high"\A};\A\Aconst buildFeature = async () => {\A  const idea = conceive();\A  const code = write(idea);\A  const result = await deploy(code);\A  return result;\A};\A\Aif (passionate) {\A  while (true) {\A    const project = create();\A    const joy = share(project);\A    happiness += joy;\A  }\A}\A\Aclass Coder {\A  constructor() {\A    this.skills = [];\A    this.dreams = Infinity;\A    this.determination = 100;\A  }\A  \A  learn(skill) {\A    this.skills.push(skill);\A    this.level++;\A  }\A}\A\Aconst magic = {\A  input: "idea",\A  process: "code",\A  output: "reality"\A};\A\Afor (const challenge of challenges) {\A  const solution = solve(challenge);\A  experience.add(solution);\A}\A\Aasync function innovate() {\A  const problem = identify();\A  const solution = design(problem);\A  await implement(solution);\A}\A\Aconst developer = {\A  mindset: "growth",\A  passion: true,\A  creativity: Infinity\A};\A\Awhile (coding) {\A  const bug = find();\A  const fix = create(bug);\A  deploy(fix);\A}\A\Aconst success = {\A  planning: 0.2,\A  execution: 0.8,\A  learning: 1.0\A};\A\Aexport default {\A  vibe: "coding",\A  mode: "flow",\A  energy: "high"\A};\A\Aconst buildFeature = async () => {\A  const idea = conceive();\A  const code = write(idea);\A  const result = await deploy(code);\A  return result;\A};\A\Aif (passionate) {\A  while (true) {\A    const project = create();\A    const joy = share(project);\A    happiness += joy;\A  }\A}\A';
-    animation: scrollUpInfinite 70s linear infinite;
-    animation-delay: -10s;
-    padding: 20px;
-}
-
-@keyframes scrollUpInfinite {
-    0% {
-        transform: translateY(0);
-    }
-    100% {
-        transform: translateY(-50%);
-    }
-}
-
-/* Animation for centered scrolling on mobile */
-@keyframes scrollUpCentered {
-    0% {
-        transform: translateX(-50%) translateY(0);
-    }
-    100% {
-        transform: translateX(-50%) translateY(-50%);
-    }
-}
-
-.code-line {
-    white-space: pre;
-    margin: 4px 0;
-}
-
-/* Pixel Characters */
-.pixel-char {
-    position: fixed;
-    z-index: 1;
-    animation: float 6s ease-in-out infinite;
-}
-
-.pixel-char-1 {
-    top: 15%;
-    right: 10%;
-    animation-delay: 0s;
-}
-
-.pixel-char-2 {
-    bottom: 20%;
-    left: 8%;
-    animation-delay: 3s;
-}
-
-@keyframes float {
+@keyframes floatOrb {
     0%, 100% {
-        transform: translateY(0px);
+        transform: translate(0, 0) scale(1);
     }
-    50% {
-        transform: translateY(-20px);
+    33% {
+        transform: translate(30px, -30px) scale(1.1);
     }
+    66% {
+        transform: translate(-20px, 20px) scale(0.9);
+    }
+}
+
+/* Hide pixel characters */
+.pixel-char {
+    display: none;
 }
 
 /* Container */
 .container {
     position: relative;
     z-index: 2;
-    max-width: 800px;
+    max-width: 1200px;
     margin: 0 auto;
-    padding: 40px 20px;
+    padding: 40px 40px 80px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 30px 20px 60px;
+    }
 }
 
 /* Logo */
@@ -495,31 +458,6 @@ body {
     .logo img {
         max-width: 200px;
     }
-
-    .pixel-char {
-        width: 40px;
-        height: 40px;
-    }
-
-    .pixel-char svg {
-        width: 40px;
-        height: 40px;
-    }
-
-    /* Responsive scrolling code - single centered column on mobile */
-    .code-background::before {
-        width: 60%;
-        left: 50%;
-        font-size: 11px;
-        opacity: 0.12;
-        text-align: center;
-        animation: scrollUpCentered 60s linear infinite;
-    }
-
-    /* Hide right column on tablet */
-    .code-background::after {
-        display: none;
-    }
 }
 
 @media (max-width: 480px) {
@@ -542,20 +480,5 @@ body {
     .submit-btn {
         padding: 16px 30px;
         font-size: 1rem;
-    }
-
-    /* Single centered scrolling code on mobile */
-    .code-background::before {
-        width: 80%;
-        left: 50%;
-        font-size: 10px;
-        opacity: 0.1;
-        text-align: center;
-        animation: scrollUpCentered 60s linear infinite;
-    }
-
-    /* Keep right column hidden on mobile */
-    .code-background::after {
-        display: none;
     }
 }

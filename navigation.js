@@ -51,5 +51,21 @@
                 link.classList.add('active');
             }
         });
+
+        // Scroll effect for navigation
+        const navigation = document.querySelector('.main-navigation');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', function() {
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll > 50) {
+                navigation.classList.add('scrolled');
+            } else {
+                navigation.classList.remove('scrolled');
+            }
+
+            lastScroll = currentScroll;
+        });
     });
 })();

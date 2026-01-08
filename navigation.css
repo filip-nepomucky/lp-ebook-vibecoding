@@ -1,10 +1,27 @@
 /* Navigation Menu */
 .main-navigation {
-    position: relative;
+    position: fixed;
+    top: 0;
+    left: 0;
     z-index: 100;
     width: 100%;
     padding: 20px 0;
-    margin-bottom: 40px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(213, 254, 157, 0.1);
+    transition: all 0.3s ease;
+}
+
+.main-navigation.scrolled {
+    padding: 15px 0;
+    background: rgba(0, 0, 0, 0.85);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Add padding to body to compensate for fixed nav */
+body {
+    padding-top: 84px;
 }
 
 .nav-container {
